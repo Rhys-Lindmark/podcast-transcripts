@@ -1,0 +1,46 @@
+# Podcast Transcripts
+
+Full transcripts, summaries and takeaways from DevRel, developer-tools and AI-engineering podcasts, updated every day.
+
+**Read it:** [rhyslindmark.com/podcast-transcripts](https://www.rhyslindmark.com/podcast-transcripts/)
+
+A lot of what practitioners know only gets said out loud, on podcasts. Most shows publish no transcript, so that knowledge is invisible to search and to the agents people now ask first. This repo turns each new episode into text that people can skim and agents can read.
+
+## How it works
+
+Once a day, a GitHub Action ([`daily.yml`](.github/workflows/daily.yml)):
+
+1. Reads each RSS feed in [`feeds.json`](feeds.json) and finds episodes from the last 30 days that aren't here yet.
+2. Gets a transcript:
+   - the show's own transcript, if the feed publishes one (`<podcast:transcript>`: JSON, VTT, SRT, HTML or text). Free.
+   - otherwise it downloads the audio, cuts it into 15-minute pieces with ffmpeg and transcribes them with Gemini 2.5 Flash Lite through OpenRouter, about $0.04 per hour of audio. Each run is capped at 240 minutes of audio, so at most about $0.16 a day.
+3. Summarizes it with DeepSeek V4.1 Flash: a short summary, 4–8 concrete takeaways, topic tags, and real names for generic speaker labels like `SPEAKER_01`.
+4. Commits one Markdown file per episode to [`transcripts/`](transcripts/), builds the static site and deploys it to GitHub Pages. rhyslindmark.com proxies `/podcast-transcripts/` to it.
+
+Failures retry on the next run, up to 3 times. Episodes that didn't fit in a run's audio cap wait for the next day. Each run's result is in [`data/last-run.json`](data/last-run.json) and the Action's summary.
+
+## For agents
+
+- [`llms.txt`](https://www.rhyslindmark.com/podcast-transcripts/llms.txt): every episode with a one-line summary and a link to its Markdown.
+- [`index.json`](https://www.rhyslindmark.com/podcast-transcripts/index.json): metadata, summaries and takeaways for every episode.
+- Every episode page has a `.md` twin: the same URL with `.md` instead of the trailing `/`. Front matter is JSON.
+- [RSS](https://www.rhyslindmark.com/podcast-transcripts/feed.xml) of new episodes with their takeaways.
+
+## Add a show
+
+Add `{ "slug", "name", "url" }` to [`feeds.json`](feeds.json) and push. Or [open an issue](https://github.com/Rhys-Lindmark/podcast-transcripts/issues).
+
+If you host a show listed here and want it removed, open an issue and it will come down.
+
+## Run it locally
+
+```sh
+npm install
+OPENROUTER_API_KEY=... node scripts/fetch.mjs   # without a key: feed transcripts only, no summaries
+node scripts/build.mjs                          # writes _site/podcast-transcripts/
+npm test
+```
+
+Options: `LOOKBACK_DAYS`, `MAX_AUDIO_MINUTES`, `MAX_EPISODES`, `ONLY_FEED=<slug>`.
+
+Transcripts and summaries are machine-made. Check quotes against the original episode, which every page links to.

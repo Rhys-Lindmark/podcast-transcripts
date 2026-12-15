@@ -1,0 +1,15 @@
+{
+  "name": "podcast-transcripts",
+  "private": true,
+  "type": "module",
+  "description": "Daily transcripts and takeaways from DevRel, devtools and AI-engineering podcasts.",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "fetch": "node scripts/fetch.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test scripts/*.test.mjs"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.2.5"
+  }
+}

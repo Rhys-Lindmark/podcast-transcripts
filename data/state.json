@@ -1,0 +1,83 @@
+{
+	"46e5c15971321630": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-sri.md",
+		"source": "feed (text/vtt)"
+	},
+	"538ea2e3326d8782": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-12-07-robotics-for-personal-cell-therapy-with-batch-size-1-fred-parietti.md",
+		"source": "feed (text/vtt)"
+	},
+	"5a3420db5c33689a": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-12-10-inside-lovable-engineering-the-13b-vibe-coding-machine-a-latent-space.md",
+		"source": "feed (text/vtt)"
+	},
+	"860b200ac42b78d6": {
+		"status": "done",
+		"path": "transcripts/pragmatic-engineer/2026-11-25-how-anthropic-builds-software-in-2026-with-katelyn-lesse.md",
+		"source": "feed (text/vtt)"
+	},
+	"895b60370014370c": {
+		"attempts": 0
+	},
+	"90b4a63d19822591": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-12-06-neurips-2026-preview-alphaxiv-s-top-100-papers-of-2026.md",
+		"source": "feed (text/vtt)"
+	},
+	"9cce8859daa7400b": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-12-04-inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-and.md",
+		"source": "feed (text/vtt)"
+	},
+	"aa6ed3e3363ba79f": {
+		"status": "done",
+		"path": "transcripts/scaling-devtools/2026-12-11-jeff-lindsay-inventor-of-webhooks-and-tom-hacohen-ceo-of-svix.md",
+		"source": "feed (application/json)"
+	},
+	"be6e5ee016d8cf7f": {
+		"status": "done",
+		"path": "transcripts/pragmatic-engineer/2026-12-02-how-ramp-builds-with-ai.md",
+		"source": "feed (text/vtt)"
+	},
+	"cb59e4b9cdfdfd0f": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-frontier-melvin-johnson.md",
+		"source": "feed (text/vtt)"
+	},
+	"d5d1d587582bfd13": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-12-04-deep-dive-on-grok-bot-1-0-lauren-tan-and-matt-palmer-spacexsi.md",
+		"source": "feed (text/vtt)"
+	},
+	"d86ea70c727f4471": {
+		"status": "done",
+		"path": "transcripts/agents-and-engineers/2026-12-08-12-weeks-of-roadmap-in-2-days.md",
+		"source": "feed (text/vtt)"
+	},
+	"e646094b72b67576": {
+		"attempts": 0
+	},
+	"e682612d9c54eb2e": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-12-08-the-state-of-agentic-commerce-jan-curn-ceo-of-apify.md",
+		"source": "feed (text/vtt)"
+	},
+	"e95ae7f282f7013e": {
+		"status": "done",
+		"path": "transcripts/agents-and-engineers/2026-12-01-why-you-shouldn-t-train-your-own-model.md",
+		"source": "feed (text/vtt)"
+	},
+	"faa4a5eae8dc27fb": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt.md",
+		"source": "feed (text/vtt)"
+	},
+	"fbdc0048085c4edc": {
+		"status": "done",
+		"path": "transcripts/pragmatic-engineer/2026-12-09-building-a-bare-metal-cloud-provider-with-48-people-railway.md",
+		"source": "feed (text/vtt)"
+	}
+}
