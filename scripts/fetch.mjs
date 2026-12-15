@@ -218,7 +218,7 @@ async function main() {
 				// the episode anyway, and the catch-up pass below retries the summary.
 				try {
 					const s = await summarizeRecord(record, transcript);
-					transcript = applySpeakerNames(transcript, s.speakers);
+					transcript = unifySpeakerNames(applySpeakerNames(transcript, s.speakers));
 					Object.assign(record, s.fields, { summaryModel: SUMMARY_MODEL });
 				} catch (err) {
 					log(`  summary failed, saving without one for now: ${err.message}`);
@@ -249,7 +249,7 @@ async function main() {
 			try {
 				const sum = await summarizeRecord(ep.meta, ep.transcript);
 				Object.assign(ep.meta, sum.fields, { summaryModel: SUMMARY_MODEL });
-				await writeEpisode(ROOT, ep.meta, applySpeakerNames(ep.transcript, sum.speakers));
+				await writeEpisode(ROOT, ep.meta, unifySpeakerNames(applySpeakerNames(ep.transcript, sum.speakers)));
 				report.summarized++;
 				log(`summarized ${s.path}`);
 			} catch (err) { log(`summary for ${id} failed: ${err.message}`); }
