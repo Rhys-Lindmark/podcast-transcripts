@@ -130,11 +130,13 @@ Return JSON only, with these keys:
 		}
 	}
 	if (!json) throw lastError;
+	// The model sometimes returns one string where a list was asked for.
+	const list = x => (Array.isArray(x) ? x : x ? [x] : []);
 	return {
 		summary: String(json.summary || '').trim(),
-		takeaways: (json.takeaways || []).map(String).map(s => s.trim()).filter(Boolean).slice(0, 8),
-		topics: [...new Set((json.topics || []).map(t => String(t).toLowerCase().trim()).filter(Boolean))].slice(0, 5),
-		guests: (json.guests || []).map(String).filter(Boolean),
+		takeaways: list(json.takeaways).map(String).map(s => s.trim()).filter(Boolean).slice(0, 8),
+		topics: [...new Set(list(json.topics).map(t => String(t).toLowerCase().trim()).filter(Boolean))].slice(0, 5),
+		guests: list(json.guests).map(String).filter(Boolean),
 		speakers: Object.fromEntries(Object.entries(json.speakers || {}).filter(([k]) => labels.includes(k)).map(([k, v]) => [k, String(v).trim()])),
 		usage,
 	};
