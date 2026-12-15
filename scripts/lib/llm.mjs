@@ -107,14 +107,25 @@ Return JSON only, with these keys:
 - "topics": 2-5 lowercase topic tags, e.g. "devrel", "community", "docs", "developer marketing", "open source", "ai agents", "evals", "pricing", "hiring", "infrastructure".
 - "guests": array of guest names (not the regular hosts), empty if unknown.
 - "speakers": an object mapping each generic speaker label used in the transcript (${labels.length ? labels.join(', ') : 'none here'}) to the person's real name, only where the transcript or notes make it clear (for example the host introduces them). Leave out any label you are not sure of. Empty object if there are no generic labels.`;
-	const { text, usage } = await chat({
-		model: SUMMARY_MODEL,
-		temperature: 0.2,
-		max_tokens: 2000,
-		response_format: { type: 'json_object' },
-		messages: [{ role: 'user', content: prompt }],
-	});
-	const json = JSON.parse(text.replace(/^```(?:json)?\s*|\s*```$/g, ''));
+	// The model sometimes stops mid-JSON (it can spend tokens reasoning first),
+	// so leave plenty of room and ask again if the JSON doesn't parse.
+	let json, usage, lastError;
+	for (let attempt = 1; attempt <= 3 && !json; attempt++) {
+		const out = await chat({
+			model: SUMMARY_MODEL,
+			temperature: attempt === 1 ? 0.2 : 0.4,
+			max_tokens: 8000,
+			response_format: { type: 'json_object' },
+			messages: [{ role: 'user', content: prompt }],
+		});
+		usage = out.usage;
+		try {
+			json = JSON.parse(out.text.trim().replace(/^```(?:json)?\s*|\s*```$/g, ''));
+		} catch (err) {
+			lastError = new Error(`summary JSON did not parse (finish: ${out.finish}, attempt ${attempt}): ${err.message}`);
+		}
+	}
+	if (!json) throw lastError;
 	return {
 		summary: String(json.summary || '').trim(),
 		takeaways: (json.takeaways || []).map(String).map(s => s.trim()).filter(Boolean).slice(0, 8),

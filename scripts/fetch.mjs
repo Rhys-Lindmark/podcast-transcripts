@@ -189,9 +189,15 @@ async function main() {
 			};
 			let transcript = got.transcript;
 			if (HAS_KEY) {
-				const s = await summarizeRecord(record, transcript);
-				transcript = applySpeakerNames(transcript, s.speakers);
-				Object.assign(record, s.fields, { summaryModel: SUMMARY_MODEL });
+				// A failed summary must not throw away a paid-for transcript: save
+				// the episode anyway, and the catch-up pass below retries the summary.
+				try {
+					const s = await summarizeRecord(record, transcript);
+					transcript = applySpeakerNames(transcript, s.speakers);
+					Object.assign(record, s.fields, { summaryModel: SUMMARY_MODEL });
+				} catch (err) {
+					log(`  summary failed, saving without one for now: ${err.message}`);
+				}
 			}
 			const file = await writeEpisode(ROOT, record, transcript);
 			state[ep.id] = { status: 'done', path: path.relative(ROOT, file), source: got.source };
@@ -216,9 +222,9 @@ async function main() {
 			const ep = await readEpisode(path.join(ROOT, s.path)).catch(() => null);
 			if (!ep || ep.meta.summary) continue;
 			try {
-				const s = await summarizeRecord(ep.meta, ep.transcript);
-				Object.assign(ep.meta, s.fields, { summaryModel: SUMMARY_MODEL });
-				await writeEpisode(ROOT, ep.meta, applySpeakerNames(ep.transcript, s.speakers));
+				const sum = await summarizeRecord(ep.meta, ep.transcript);
+				Object.assign(ep.meta, sum.fields, { summaryModel: SUMMARY_MODEL });
+				await writeEpisode(ROOT, ep.meta, applySpeakerNames(ep.transcript, sum.speakers));
 				report.summarized++;
 				log(`summarized ${s.path}`);
 			} catch (err) { log(`summary for ${id} failed: ${err.message}`); }
