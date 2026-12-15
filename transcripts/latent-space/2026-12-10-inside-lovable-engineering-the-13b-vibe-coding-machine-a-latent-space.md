@@ -12,7 +12,29 @@
   "description": "Give 100 coding agents the same problem and you can throw out every answer that fails to compile. What if all 100 pass? At AI Engineer CODE, we teamed up with Scott Tolinski of Syntax ( https://syntax.fm/about ) to ask Lovable cofounder and CTO Fabian ... Full show notes and links",
   "transcriptSource": "feed (text/vtt)",
   "words": 8041,
-  "slug": "2026-12-10-inside-lovable-engineering-the-13b-vibe-coding-machine-a-latent-space"
+  "slug": "2026-12-10-inside-lovable-engineering-the-13b-vibe-coding-machine-a-latent-space",
+  "summary": "Fabian Hedin, CTO and co-founder of Lovable, joins a Latent Space × Syntax.fm crossover episode to explain how Lovable moved from simple frontend generation to a full-stack app and business platform. He covers the agent runtime, parallel agents, evals and routing, the Rust Vite rewrite, and Lovable's push into business operations like payments and incorporation.",
+  "takeaways": [
+    "Lovable uses RAG over fleet-wide app errors and latest library docs to inject fixes when models have stale training data, Fabian said.",
+    "Lovable can fan out up to 100 agents on the same problem, but only when it can verify results via build/type errors and merge successful solutions, Fabian said.",
+    "For business-level changes, Lovable evaluates agent proposals with product metrics and payment signals because compile success does not prove user value, Fabian said.",
+    "Lovable routes simple requests like button-color changes to smaller fine-tuned open-source models and sends complex work to the best model, Fabian said.",
+    "Lovable avoids over-optimizing its harness for one model family and uses A/B tests and evals to adapt quickly when new models arrive, Fabian said.",
+    "Lovable rewrote Vite in Rust because build tools are verifiable by input/output and per-sandbox memory matters at million-per-day scale; one engineer prototyped it in a week, Fabian said.",
+    "Lovable changed pricing from per-message credits to output-token-based pricing after verbose models threatened gross margin, Fabian said.",
+    "Lovable's design team runs large eval sets on initial generations to make default designs opinionated and avoid \"purple slop\" when users lack design preferences, Fabian said."
+  ],
+  "topics": [
+    "ai agents",
+    "evals",
+    "infrastructure",
+    "pricing",
+    "vibe coding"
+  ],
+  "guests": [
+    "Fabian Hedin"
+  ],
+  "summaryModel": "deepseek/deepseek-v4.1-flash-1017"
 }
 ---
 
@@ -20,7 +42,22 @@
 
 **Latent Space** · 2026-12-10 · 36 min · [Original episode](https://latent.space/p/lovable)
 
-<sub>Transcript: feed (text/vtt). Machine-made, so check quotes against the episode.</sub>
+## Summary
+
+Fabian Hedin, CTO and co-founder of Lovable, joins a Latent Space × Syntax.fm crossover episode to explain how Lovable moved from simple frontend generation to a full-stack app and business platform. He covers the agent runtime, parallel agents, evals and routing, the Rust Vite rewrite, and Lovable's push into business operations like payments and incorporation.
+
+## Takeaways
+
+- Lovable uses RAG over fleet-wide app errors and latest library docs to inject fixes when models have stale training data, Fabian said.
+- Lovable can fan out up to 100 agents on the same problem, but only when it can verify results via build/type errors and merge successful solutions, Fabian said.
+- For business-level changes, Lovable evaluates agent proposals with product metrics and payment signals because compile success does not prove user value, Fabian said.
+- Lovable routes simple requests like button-color changes to smaller fine-tuned open-source models and sends complex work to the best model, Fabian said.
+- Lovable avoids over-optimizing its harness for one model family and uses A/B tests and evals to adapt quickly when new models arrive, Fabian said.
+- Lovable rewrote Vite in Rust because build tools are verifiable by input/output and per-sandbox memory matters at million-per-day scale; one engineer prototyped it in a week, Fabian said.
+- Lovable changed pricing from per-message credits to output-token-based pricing after verbose models threatened gross margin, Fabian said.
+- Lovable's design team runs large eval sets on initial generations to make default designs opinionated and avoid "purple slop" when users lack design preferences, Fabian said.
+
+<sub>Transcript: feed (text/vtt). Summary and takeaways written by deepseek/deepseek-v4.1-flash-1017. Machine-made, so check quotes against the episode.</sub>
 
 ## Transcript
 

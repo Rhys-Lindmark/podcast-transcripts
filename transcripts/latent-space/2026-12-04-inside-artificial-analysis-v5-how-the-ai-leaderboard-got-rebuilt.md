@@ -12,7 +12,30 @@
   "description": "When we first had Artificial Analysis on ( https://latent.space/p/artificialanalysis/ ), we talked about how a side project in Sydney became a leaderboard that engineers check every time a new model drops. For the return visit, we asked cofounders Mica... Full show notes and links",
   "transcriptSource": "feed (text/vtt)",
   "words": 26625,
-  "slug": "2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt"
+  "slug": "2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt",
+  "summary": "This Latent Space episode features Artificial Analysis cofounders Micah and George discussing the rebuild of their AI leaderboard as Index V5. They explain how benchmarking is shifting toward private test sets, agentic tasks, cost/speed trade-offs, custom evals, gateways, decision models, and even robotics.",
+  "takeaways": [
+    "Artificial Analysis moved Index V5 to roughly 60% private benchmarks while publishing public example splits to balance anti-overfitting with transparency, according to Micah and George.",
+    "To prevent benchmark gaming, Artificial Analysis contractually requires labs not to monitor private eval traffic and scans coding-agent trajectories for Git-history lookups, failing those tasks.",
+    "Use time-per-task and cost-per-task alongside the Intelligence Index; effort levels can create more than 10x cost differences on the same model and over 100x between models.",
+    "For custom evals, shortlist models with Artificial Analysis benchmarks and then build a task-specific benchmark via Optima rather than blindly swapping production endpoints.",
+    "Artificial Analysis found harness choice matters less than model choice for task completion, but harnesses can affect speed and cost; they use Stirrup as an open-source reference harness.",
+    "Artificial Analysis does not sell RL training data to labs to avoid conflicts of interest, relying instead on private pre-release benchmarking and Optima for revenue.",
+    "For over-time model progress, use the Artificial Analysis Progress Index and item response theory rather than plotting the current Intelligence Index over time.",
+    "Artificial Analysis is testing frontier language models as agents controlling robot arms through tools and cameras; their 'Hello, World!' robot demo only began working this year."
+  ],
+  "topics": [
+    "evals",
+    "benchmarks",
+    "ai agents",
+    "developer tools",
+    "robotics"
+  ],
+  "guests": [
+    "Micah",
+    "George"
+  ],
+  "summaryModel": "deepseek/deepseek-v4.1-flash-1017"
 }
 ---
 
@@ -20,7 +43,22 @@
 
 **Latent Space** · 2026-12-04 · 2 h 4 min · [Original episode](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_artificial_analysis_v5_how_the_ai_leaderboard_got_rebuilt)
 
-<sub>Transcript: feed (text/vtt). Machine-made, so check quotes against the episode.</sub>
+## Summary
+
+This Latent Space episode features Artificial Analysis cofounders Micah and George discussing the rebuild of their AI leaderboard as Index V5. They explain how benchmarking is shifting toward private test sets, agentic tasks, cost/speed trade-offs, custom evals, gateways, decision models, and even robotics.
+
+## Takeaways
+
+- Artificial Analysis moved Index V5 to roughly 60% private benchmarks while publishing public example splits to balance anti-overfitting with transparency, according to Micah and George.
+- To prevent benchmark gaming, Artificial Analysis contractually requires labs not to monitor private eval traffic and scans coding-agent trajectories for Git-history lookups, failing those tasks.
+- Use time-per-task and cost-per-task alongside the Intelligence Index; effort levels can create more than 10x cost differences on the same model and over 100x between models.
+- For custom evals, shortlist models with Artificial Analysis benchmarks and then build a task-specific benchmark via Optima rather than blindly swapping production endpoints.
+- Artificial Analysis found harness choice matters less than model choice for task completion, but harnesses can affect speed and cost; they use Stirrup as an open-source reference harness.
+- Artificial Analysis does not sell RL training data to labs to avoid conflicts of interest, relying instead on private pre-release benchmarking and Optima for revenue.
+- For over-time model progress, use the Artificial Analysis Progress Index and item response theory rather than plotting the current Intelligence Index over time.
+- Artificial Analysis is testing frontier language models as agents controlling robot arms through tools and cameras; their 'Hello, World!' robot demo only began working this year.
+
+<sub>Transcript: feed (text/vtt). Summary and takeaways written by deepseek/deepseek-v4.1-flash-1017. Machine-made, so check quotes against the episode.</sub>
 
 ## Transcript
 

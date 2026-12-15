@@ -12,7 +12,30 @@
   "description": "In this episode, Jeff Lindsay, best known as the inventor of webhooks, and Tom Hacohen, co-founder and CEO of Svix, tell the story of how webhooks started and where they're going. Jeff explains how a 2007 blog post gave an unnamed pattern a name, why it felt like nobody got it, and how GitHub made it take off. We also talk about Localtunnel and ngrok, prototyping Docker, Standard Webhooks, WebAssembly, and what AI means for standards. Links: • Jeff Lindsay : • Jeff's 2007 post, \"Web hooks to revolutionize the web\" • Sponsor Jeff's work on GitHub • Jeff on X • Svix • Tom Hacohen on X • Trigger.dev",
   "transcriptSource": "feed (application/json)",
   "words": 10334,
-  "slug": "2026-12-11-jeff-lindsay-inventor-of-webhooks-and-tom-hacohen-ceo-of-svix"
+  "slug": "2026-12-11-jeff-lindsay-inventor-of-webhooks-and-tom-hacohen-ceo-of-svix",
+  "summary": "Jack hosts a conversation with Jeff Lindsay, inventor of webhooks, and Tom Hacohen, CEO of Svix, about how webhooks were named and adopted, how Standard Webhooks documents existing practice, and where webhooks and extension points go next with WebAssembly and AI. They trace the pattern from Jeff’s 2007 blog post through GitHub’s adoption, LocalTunnel/ngrok, and Svix’s webhook infrastructure work.",
+  "takeaways": [
+    "Jeff Lindsay coined “webhooks” in a 2007 blog post to give an existing integration pattern a name, and he says naming mattered because it made the pattern referable and discussable.",
+    "Jeff Lindsay says GitHub was the clear turning point: it featured webhooks on its homepage and linked to his post, and he credits webhooks with helping GitHub build an integration ecosystem.",
+    "Tom Hacohen says Standard Webhooks was built by documenting patterns already working in production and aligning to industry norms rather than designing a better spec from scratch.",
+    "Tom Hacohen says OpenAI, Gemini, and Anthropic adopted Standard Webhooks in the last 12 months, and Jeff Lindsay suggests AI tools may default to standards when generating new systems.",
+    "Jeff Lindsay says if he solved webhooks today he would include WebAssembly for running untrusted extension code, citing Shopify’s early Wasm extension points as cumbersome at the time.",
+    "Tom Hacohen says one missed webhook is enough to make users distrust an integration, citing GitHub’s lack of retries causing Vercel/CI failures; Svix handles retries, fanout, and observability.",
+    "Jeff Lindsay built LocalTunnel to give localhost a public URL for testing webhooks; Alan Shreve later built ngrok, which Jeff describes as a better implementation.",
+    "Tom Hacohen says Svix built a tool to auto-create a Zapier integration from webhook configuration, and even with AI one-shotting code, common interfaces still remove friction."
+  ],
+  "topics": [
+    "webhooks",
+    "standards",
+    "devrel",
+    "ai agents",
+    "infrastructure"
+  ],
+  "guests": [
+    "Jeff Lindsay",
+    "Tom Hacohen"
+  ],
+  "summaryModel": "deepseek/deepseek-v4.1-flash-1017"
 }
 ---
 
@@ -20,7 +43,22 @@
 
 **Scaling DevTools** · 2026-12-11 · 1 h 4 min · [Original episode](https://podcast.scalingdevtools.com/episodes/jeff-lindsay-and-tom-hacohen-from-svix-the-origin-story-of-webhooks-and-where-theyre-going)
 
-<sub>Transcript: feed (application/json). Machine-made, so check quotes against the episode.</sub>
+## Summary
+
+Jack hosts a conversation with Jeff Lindsay, inventor of webhooks, and Tom Hacohen, CEO of Svix, about how webhooks were named and adopted, how Standard Webhooks documents existing practice, and where webhooks and extension points go next with WebAssembly and AI. They trace the pattern from Jeff’s 2007 blog post through GitHub’s adoption, LocalTunnel/ngrok, and Svix’s webhook infrastructure work.
+
+## Takeaways
+
+- Jeff Lindsay coined “webhooks” in a 2007 blog post to give an existing integration pattern a name, and he says naming mattered because it made the pattern referable and discussable.
+- Jeff Lindsay says GitHub was the clear turning point: it featured webhooks on its homepage and linked to his post, and he credits webhooks with helping GitHub build an integration ecosystem.
+- Tom Hacohen says Standard Webhooks was built by documenting patterns already working in production and aligning to industry norms rather than designing a better spec from scratch.
+- Tom Hacohen says OpenAI, Gemini, and Anthropic adopted Standard Webhooks in the last 12 months, and Jeff Lindsay suggests AI tools may default to standards when generating new systems.
+- Jeff Lindsay says if he solved webhooks today he would include WebAssembly for running untrusted extension code, citing Shopify’s early Wasm extension points as cumbersome at the time.
+- Tom Hacohen says one missed webhook is enough to make users distrust an integration, citing GitHub’s lack of retries causing Vercel/CI failures; Svix handles retries, fanout, and observability.
+- Jeff Lindsay built LocalTunnel to give localhost a public URL for testing webhooks; Alan Shreve later built ngrok, which Jeff describes as a better implementation.
+- Tom Hacohen says Svix built a tool to auto-create a Zapier integration from webhook configuration, and even with AI one-shotting code, common interfaces still remove friction.
+
+<sub>Transcript: feed (application/json). Summary and takeaways written by deepseek/deepseek-v4.1-flash-1017. Machine-made, so check quotes against the episode.</sub>
 
 ## Transcript
 

@@ -1,7 +1,64 @@
 {
+	"0d36f40af6b05f2e": {
+		"status": "done",
+		"path": "transcripts/agents-and-engineers/2026-11-17-from-a-20-contract-to-browser-automation-at-scale.md",
+		"source": "feed (text/vtt)"
+	},
+	"104714731bfddded": {
+		"status": "done",
+		"path": "transcripts/dev-interrupted/2026-12-11-observability-makes-running-agents-cheaper-at-scale-lexisnexis-risk.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
+	},
+	"19260b38b0cdd695": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai.md",
+		"source": "feed (text/vtt)"
+	},
+	"1b116015e8aca08b": {
+		"attempts": 0
+	},
+	"2ad44c3b2ad5cafa": {
+		"attempts": 0
+	},
+	"2bcb9e39669f152e": {
+		"attempts": 0
+	},
+	"2e83d908f215d478": {
+		"attempts": 0
+	},
+	"2f75a3ad2fc8927e": {
+		"attempts": 0
+	},
+	"3913dfbeace080f4": {
+		"attempts": 0
+	},
+	"3ca107541e55afeb": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-11-30-your-brain-is-not-ram-your-personality-is-in-the-wetware-viren-jain.md",
+		"source": "feed (text/vtt)"
+	},
+	"3dae54492a3408e3": {
+		"attempts": 0
+	},
+	"46671e84723cc431": {
+		"attempts": 0
+	},
 	"46e5c15971321630": {
 		"status": "done",
 		"path": "transcripts/latent-space/2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-sri.md",
+		"source": "feed (text/vtt)"
+	},
+	"477cca4a4e28375b": {
+		"status": "done",
+		"path": "transcripts/pragmatic-engineer/2026-11-16-software-engineering-after-code-becomes-cheap-with-satya-nadella.md",
+		"source": "feed (text/vtt)"
+	},
+	"498f1325a106fd12": {
+		"attempts": 0
+	},
+	"4bfffa7ddbde22b6": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-11-27-inside-the-ai-training-data-market-gabe-greenberg-g2i.md",
 		"source": "feed (text/vtt)"
 	},
 	"538ea2e3326d8782": {
@@ -9,33 +66,84 @@
 		"path": "transcripts/latent-space/2026-12-07-robotics-for-personal-cell-therapy-with-batch-size-1-fred-parietti.md",
 		"source": "feed (text/vtt)"
 	},
+	"5819cbadd457d694": {
+		"attempts": 0
+	},
 	"5a3420db5c33689a": {
 		"status": "done",
 		"path": "transcripts/latent-space/2026-12-10-inside-lovable-engineering-the-13b-vibe-coding-machine-a-latent-space.md",
 		"source": "feed (text/vtt)"
+	},
+	"5fb44383b001d92c": {
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-12-10-sed-news-nvidia-s-ceo-reversal-anthropic-s-ipo-and-git-at-agent-scale.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
+	},
+	"7d5fbf70e000bf50": {
+		"status": "done",
+		"path": "transcripts/agents-and-engineers/2026-11-24-opinionated-stacks-as-guardrails-for-agents.md",
+		"source": "feed (text/vtt)"
+	},
+	"831c00f0d5053201": {
+		"attempts": 0
 	},
 	"860b200ac42b78d6": {
 		"status": "done",
 		"path": "transcripts/pragmatic-engineer/2026-11-25-how-anthropic-builds-software-in-2026-with-katelyn-lesse.md",
 		"source": "feed (text/vtt)"
 	},
+	"86652316d8ada6ff": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-11-19-why-linear-says-issue-tracking-is-dead-cristina-cordova-coo.md",
+		"source": "feed (text/vtt)"
+	},
 	"895b60370014370c": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/community-pulse/2026-12-11-the-evolution-of-devrel.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"90b4a63d19822591": {
 		"status": "done",
 		"path": "transcripts/latent-space/2026-12-06-neurips-2026-preview-alphaxiv-s-top-100-papers-of-2026.md",
 		"source": "feed (text/vtt)"
 	},
+	"91121194ccb1423f": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-11-16-building-visual-intelligence-andreas-blattmann-and-dustin-podell.md",
+		"source": "feed (text/vtt)"
+	},
+	"9bdbe0d33d517fcf": {
+		"attempts": 1,
+		"lastError": "Unterminated string in JSON at position 1374 (line 1 column 1375)",
+		"lastTried": "2026-12-15T01:14:25.765Z",
+		"status": "failed"
+	},
 	"9cce8859daa7400b": {
 		"status": "done",
 		"path": "transcripts/latent-space/2026-12-04-inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-and.md",
 		"source": "feed (text/vtt)"
 	},
+	"a45762abfe7825dd": {
+		"attempts": 0
+	},
 	"aa6ed3e3363ba79f": {
 		"status": "done",
 		"path": "transcripts/scaling-devtools/2026-12-11-jeff-lindsay-inventor-of-webhooks-and-tom-hacohen-ceo-of-svix.md",
 		"source": "feed (application/json)"
+	},
+	"af6ae9fbe34eafbc": {
+		"attempts": 0
+	},
+	"b284fc8f4b967f38": {
+		"attempts": 0
+	},
+	"b2bdf85e201aa795": {
+		"status": "done",
+		"path": "transcripts/dev-interrupted/2026-12-08-do-developers-trust-ai-yet-inside-the-2026-developer-survey-stack.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
+	},
+	"b32d92fb293bae24": {
+		"attempts": 0
 	},
 	"be6e5ee016d8cf7f": {
 		"status": "done",
@@ -47,6 +155,9 @@
 		"path": "transcripts/latent-space/2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-frontier-melvin-johnson.md",
 		"source": "feed (text/vtt)"
 	},
+	"d142eba45c77a2b7": {
+		"attempts": 0
+	},
 	"d5d1d587582bfd13": {
 		"status": "done",
 		"path": "transcripts/latent-space/2026-12-04-deep-dive-on-grok-bot-1-0-lauren-tan-and-matt-palmer-spacexsi.md",
@@ -57,18 +168,47 @@
 		"path": "transcripts/agents-and-engineers/2026-12-08-12-weeks-of-roadmap-in-2-days.md",
 		"source": "feed (text/vtt)"
 	},
-	"e646094b72b67576": {
+	"df6c1d2703573ccb": {
 		"attempts": 0
+	},
+	"e37f51fc3cbfc036": {
+		"attempts": 0
+	},
+	"e4b1239b04d6d899": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-11-25-the-revolution-vs-the-renaissance-thariq-shihipar-openai.md",
+		"source": "feed (text/vtt)"
+	},
+	"e4b3f3ffd7d6ae56": {
+		"attempts": 0
+	},
+	"e646094b72b67576": {
+		"attempts": 1,
+		"lastError": "Unterminated string in JSON at position 1199 (line 7 column 144)",
+		"lastTried": "2026-12-15T01:03:37.764Z",
+		"status": "failed"
 	},
 	"e682612d9c54eb2e": {
 		"status": "done",
 		"path": "transcripts/latent-space/2026-12-08-the-state-of-agentic-commerce-jan-curn-ceo-of-apify.md",
 		"source": "feed (text/vtt)"
 	},
+	"e839e9e4c0bc4b14": {
+		"attempts": 0
+	},
 	"e95ae7f282f7013e": {
 		"status": "done",
 		"path": "transcripts/agents-and-engineers/2026-12-01-why-you-shouldn-t-train-your-own-model.md",
 		"source": "feed (text/vtt)"
+	},
+	"efaaa1824f7bd6b9": {
+		"attempts": 0
+	},
+	"f18a555383da1782": {
+		"attempts": 0
+	},
+	"f30708ffb0ad964f": {
+		"attempts": 0
 	},
 	"faa4a5eae8dc27fb": {
 		"status": "done",

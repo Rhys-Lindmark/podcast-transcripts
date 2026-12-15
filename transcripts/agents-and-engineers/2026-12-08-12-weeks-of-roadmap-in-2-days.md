@@ -12,7 +12,29 @@
   "description": "Jon Bell is the co-founder and chief product officer of Obvious, where he leads product strategy. He was previously a global product lead at Netflix, held product roles at Mailchimp and Udacity, and co-founded the meal delivery startup Entrée. Dan Gerlanc and Jon discuss how teams can underwrite agent work, meaning they have enough evidence to put their names on it. Jon describes how a rise in pull request volume changed the way Obvious organized its engineering team, and how the Frontier hackathons helped shape AutoBuild. He explains how to work backward from the risks of a change to the evidence reviewers need and the tools agentic AI needs to produce it. They also ask what teams should do with the time that faster execution buys them. Jon talks about exploring more ideas before committing to one, the effort it takes to develop your own judgment, and the lesson he learned from a Netflix data scientist who asked what decision a measurement would serve. When Dan asks about the limits of models, Jon is reluctant to predict what they'll never do. He brings the conversation back to what makes work meaningful, with two questions he asks candidates at Obvious. Full episode notes Transcript Chapters (00:00) - What it means to underwrite agent work (04:03) - The experiments behind Frontier (16:51) - AutoBuild and reviewing whole features (24:46) - Designing workflows around risk and evidence (37:48) - Deciding what to build when execution speeds up (43:32) - Thinking for yourself with LLMs at hand (49:23) - Product judgment, metrics, and reliable priors (55:27) - Future model capabilities and meaningful work ⠀ Links from the show -------------------- Obvious AutoBuild Frontier double diamond knowledge graph Thomas Wiecki PyMC theory of mind priors RAG feature flag critical theories ⠀ Guests ------- Jon Bell, CPO & Co-Founder, Obvious LinkedIn ⠀ Follow the podcast ------------------- LinkedIn Threads Instagram TikTok ⠀ Follow Dan Gerlanc ------------------- X LinkedIn Threads Bluesky",
   "transcriptSource": "feed (text/vtt)",
   "words": 10089,
-  "slug": "2026-12-08-12-weeks-of-roadmap-in-2-days"
+  "slug": "2026-12-08-12-weeks-of-roadmap-in-2-days",
+  "summary": "Jon Bell, co-founder and CPO of Obvious, talks with host Dan Gerlanc about how his team ships roughly twelve weeks of roadmap in two days using agentic AI, and what it takes to trust that output. He explains how Obvious reorganized itself as if it were a 100-person engineering org, how the Frontier hackathons turned that internal experiment into a product (AutoBuild), and how to work backward from risk to the evidence reviewers need.",
+  "takeaways": [
+    "Work backward from risk to evidence: Jon Bell says the higher the risk of a change, the more incontrovertible the evidence must be, so define what you'd need to see to sign off before deciding what tooling agents need.",
+    "Give agents the same verification tools humans use — for UI work, have them click through the app, capture screenshots and video, and compare against requirements and feature flags.",
+    "Design your organization as if it were 10x larger: Obvious went from about 100 to over 1,000 merged PRs a week with 10 engineers by running itself like a 100-person engineering org, applying human org principles to agent teams.",
+    "Review whole features rather than single PRs: agents work in release branches producing 20k-80k line rollups, so use policies that let agents sign off inside an envelope and escalate outside it.",
+    "Spend the time faster execution buys on diverging before converging — Jon Bell argues for exploring more ideas and entertaining unfeasible ones instead of taking the straight line from idea to ship.",
+    "Don't outsource your own judgment to LLMs: Bell says laboring to build your own counterarguments, reading the book yourself, and developing an internal constitution beats asking a model to challenge you.",
+    "Ask what decision a measurement will serve before measuring — Bell credits a Netflix data scientist with this, and says a few reliable priors beat more activity, people, or tokens.",
+    "Run a Frontier-style session: teams do a few days of homework, budget roughly $5,000 in LLM spend, and bring their own roadmap to ship about twelve weeks of work in two to three days."
+  ],
+  "topics": [
+    "ai agents",
+    "engineering management",
+    "product management",
+    "evals",
+    "developer tools"
+  ],
+  "guests": [
+    "Jon Bell"
+  ],
+  "summaryModel": "deepseek/deepseek-v4.1-flash-1017"
 }
 ---
 
@@ -20,7 +42,22 @@
 
 **Agents and Engineers** · 2026-12-08 · 1 h 1 min · [Original episode](https://agentsandengineers.com/episodes/0028-12-weeks-of-roadmap-in-2-days/)
 
-<sub>Transcript: feed (text/vtt). Machine-made, so check quotes against the episode.</sub>
+## Summary
+
+Jon Bell, co-founder and CPO of Obvious, talks with host Dan Gerlanc about how his team ships roughly twelve weeks of roadmap in two days using agentic AI, and what it takes to trust that output. He explains how Obvious reorganized itself as if it were a 100-person engineering org, how the Frontier hackathons turned that internal experiment into a product (AutoBuild), and how to work backward from risk to the evidence reviewers need.
+
+## Takeaways
+
+- Work backward from risk to evidence: Jon Bell says the higher the risk of a change, the more incontrovertible the evidence must be, so define what you'd need to see to sign off before deciding what tooling agents need.
+- Give agents the same verification tools humans use — for UI work, have them click through the app, capture screenshots and video, and compare against requirements and feature flags.
+- Design your organization as if it were 10x larger: Obvious went from about 100 to over 1,000 merged PRs a week with 10 engineers by running itself like a 100-person engineering org, applying human org principles to agent teams.
+- Review whole features rather than single PRs: agents work in release branches producing 20k-80k line rollups, so use policies that let agents sign off inside an envelope and escalate outside it.
+- Spend the time faster execution buys on diverging before converging — Jon Bell argues for exploring more ideas and entertaining unfeasible ones instead of taking the straight line from idea to ship.
+- Don't outsource your own judgment to LLMs: Bell says laboring to build your own counterarguments, reading the book yourself, and developing an internal constitution beats asking a model to challenge you.
+- Ask what decision a measurement will serve before measuring — Bell credits a Netflix data scientist with this, and says a few reliable priors beat more activity, people, or tokens.
+- Run a Frontier-style session: teams do a few days of homework, budget roughly $5,000 in LLM spend, and bring their own roadmap to ship about twelve weeks of work in two to three days.
+
+<sub>Transcript: feed (text/vtt). Summary and takeaways written by deepseek/deepseek-v4.1-flash-1017. Machine-made, so check quotes against the episode.</sub>
 
 ## Transcript
 

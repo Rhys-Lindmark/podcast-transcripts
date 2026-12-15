@@ -12,7 +12,30 @@
   "description": "Ode with Anthropic ( https://ode.com/ ) thinks you can build a trillion-dollar services business right now. Anthropic, Blackstone and Hellman & Friedman are among the investors who put $1.5 billion ( https://techcrunch.com/2026/05/04/anthropic-and-open... Full show notes and links",
   "transcriptSource": "feed (text/vtt)",
   "words": 18466,
-  "slug": "2026-12-04-inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-and"
+  "slug": "2026-12-04-inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-and",
+  "summary": "Eddie Siegel and Hugh Wimberly of Ode (formerly Fractional) explain how a small applied-AI services firm became a $1.5B joint venture with Anthropic, Blackstone and Hellman & Friedman. They walk through how engagements are scoped and staffed, why tiny pods beat big consulting teams, and where they think AI services work does and doesn't pay off.",
+  "takeaways": [
+    "Staff engagements with 2–3 engineers plus a part-time forward-deployed PM, with about five as the ceiling — Eddie Siegel argues four of the right people can move a billion dollars of P&L in months.",
+    "Hire experienced generalist software engineers (roughly 80% with 10+ years, half former founders) and teach them applied AI on client work, rather than hiring from big consultancies.",
+    "Pick the lowest change-management form factor: Hugh Wimberly's team prefilled the client's existing UI with AI instead of shipping a new chatbot that requires a new login and new habits.",
+    "Build a set of evals at the start of every engagement and begin with the simplest deterministic pipeline; only move to a true agent once the agentic setup outscores the pipelines on those evals.",
+    "Don't build a reusable internal platform — Ode's voice-agent framework was obsolete within six months as off-the-shelf tooling caught up, and 'the model is the platform.'",
+    "Decline work that a better model will obviate in a year, such as something a client's employees could do themselves with Claude Desktop plus a few MCPs.",
+    "Price on outcomes where the north star makes it obvious (cost per document, EBITDA lift), but budget for messy measurement, delayed payment, and re-aligning incentives mid-engagement.",
+    "Treat code modernization as a red flag: Hugh Wimberly says he has never seen it succeed, and Ode's first such project is staged as incremental milestones with a go/no-go after each."
+  ],
+  "topics": [
+    "ai services",
+    "forward deployed engineers",
+    "hiring",
+    "pricing",
+    "evals"
+  ],
+  "guests": [
+    "Eddie Siegel",
+    "Hugh Wimberly"
+  ],
+  "summaryModel": "deepseek/deepseek-v4.1-flash-1017"
 }
 ---
 
@@ -20,7 +43,22 @@
 
 **Latent Space** · 2026-12-04 · 1 h 15 min · [Original episode](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/inside_ode_with_anthropic_s_1_5b_ai_services_bet_eddie_siegel_hugh_wimberly)
 
-<sub>Transcript: feed (text/vtt). Machine-made, so check quotes against the episode.</sub>
+## Summary
+
+Eddie Siegel and Hugh Wimberly of Ode (formerly Fractional) explain how a small applied-AI services firm became a $1.5B joint venture with Anthropic, Blackstone and Hellman & Friedman. They walk through how engagements are scoped and staffed, why tiny pods beat big consulting teams, and where they think AI services work does and doesn't pay off.
+
+## Takeaways
+
+- Staff engagements with 2–3 engineers plus a part-time forward-deployed PM, with about five as the ceiling — Eddie Siegel argues four of the right people can move a billion dollars of P&L in months.
+- Hire experienced generalist software engineers (roughly 80% with 10+ years, half former founders) and teach them applied AI on client work, rather than hiring from big consultancies.
+- Pick the lowest change-management form factor: Hugh Wimberly's team prefilled the client's existing UI with AI instead of shipping a new chatbot that requires a new login and new habits.
+- Build a set of evals at the start of every engagement and begin with the simplest deterministic pipeline; only move to a true agent once the agentic setup outscores the pipelines on those evals.
+- Don't build a reusable internal platform — Ode's voice-agent framework was obsolete within six months as off-the-shelf tooling caught up, and 'the model is the platform.'
+- Decline work that a better model will obviate in a year, such as something a client's employees could do themselves with Claude Desktop plus a few MCPs.
+- Price on outcomes where the north star makes it obvious (cost per document, EBITDA lift), but budget for messy measurement, delayed payment, and re-aligning incentives mid-engagement.
+- Treat code modernization as a red flag: Hugh Wimberly says he has never seen it succeed, and Ode's first such project is staged as incremental milestones with a go/no-go after each.
+
+<sub>Transcript: feed (text/vtt). Summary and takeaways written by deepseek/deepseek-v4.1-flash-1017. Machine-made, so check quotes against the episode.</sub>
 
 ## Transcript
 

@@ -1,15 +1,138 @@
 {
-	"started": "2026-12-15T00:40:03.204Z",
-	"hasKey": false,
+	"started": "2026-12-15T00:59:57.664Z",
+	"hasKey": true,
 	"feeds": {
+		"scaling-devtools": {
+			"recent": 1
+		},
 		"community-pulse": {
 			"recent": 1
+		},
+		"heavybit": {
+			"recent": 3
+		},
+		"devtools-fm": {
+			"recent": 2
+		},
+		"dev-interrupted": {
+			"recent": 8
+		},
+		"latent-space": {
+			"recent": 17
+		},
+		"pragmatic-engineer": {
+			"recent": 5
+		},
+		"changelog-interviews": {
+			"recent": 4
+		},
+		"agents-and-engineers": {
+			"recent": 4
+		},
+		"software-engineering-daily": {
+			"recent": 8
+		},
+		"open-source-startup": {
+			"recent": 0
+		},
+		"business-of-open-source": {
+			"recent": 0
 		}
 	},
-	"added": [],
-	"failed": [],
-	"deferred": 1,
-	"summarized": 0,
-	"finished": "2026-12-15T00:40:03.506Z",
-	"audioMinutes": 0
+	"added": [
+		{
+			"show": "Dev Interrupted",
+			"title": "Observability makes running agents cheaper at scale | LexisNexis Risk Solutions' Neil Wilson",
+			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
+			"words": 5929
+		},
+		{
+			"show": "Community Pulse",
+			"title": "The Evolution of DevRel",
+			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
+			"words": 7491
+		},
+		{
+			"show": "Software Engineering Daily",
+			"title": "SED News: NVIDIA’s CEO Reversal, Anthropic’s IPO, and Git at Agent Scale",
+			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
+			"words": 57680
+		},
+		{
+			"show": "Dev Interrupted",
+			"title": "Do developers trust AI yet? Inside the 2026 Developer Survey | Stack Overflow's Erin Yepis",
+			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
+			"words": 36769
+		},
+		{
+			"show": "Latent Space",
+			"title": "🔬 Your Brain Is Not RAM: Your Personality Is In the Wetware — Viren Jain, Google Research",
+			"source": "feed (text/vtt)",
+			"words": 18176
+		},
+		{
+			"show": "Latent Space",
+			"title": "Inside the AI Training Data Market — Gabe Greenberg, G2i",
+			"source": "feed (text/vtt)",
+			"words": 6889
+		},
+		{
+			"show": "Latent Space",
+			"title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+			"source": "feed (text/vtt)",
+			"words": 17263
+		},
+		{
+			"show": "Latent Space",
+			"title": "The Revolution vs The Renaissance — Thariq Shihipar, OpenAI",
+			"source": "feed (text/vtt)",
+			"words": 11461
+		},
+		{
+			"show": "Agents and Engineers",
+			"title": "Opinionated Stacks as Guardrails for Agents",
+			"source": "feed (text/vtt)",
+			"words": 10648
+		},
+		{
+			"show": "Latent Space",
+			"title": "Why Linear says Issue Tracking is Dead — Cristina Cordova, COO",
+			"source": "feed (text/vtt)",
+			"words": 17061
+		},
+		{
+			"show": "Agents and Engineers",
+			"title": "From a $20 Contract to Browser Automation at Scale",
+			"source": "feed (text/vtt)",
+			"words": 13022
+		},
+		{
+			"show": "Latent Space",
+			"title": "Building Visual Intelligence — Andreas Blattmann & Dustin Podell, Black Forest Labs",
+			"source": "feed (text/vtt)",
+			"words": 22760
+		},
+		{
+			"show": "The Pragmatic Engineer",
+			"title": "Software engineering after code becomes cheap with Satya Nadella",
+			"source": "feed (text/vtt)",
+			"words": 11611
+		}
+	],
+	"failed": [
+		{
+			"show": "Latent Space",
+			"title": "⚡ Silicon Valley Is Reward Hacking — Jessy Huang",
+			"error": "Unterminated string in JSON at position 1199 (line 7 column 144)"
+		},
+		{
+			"show": "The Pragmatic Engineer",
+			"title": "Software factories and code reviews with Harjot Gill",
+			"error": "Unterminated string in JSON at position 1374 (line 1 column 1375)"
+		}
+	],
+	"deferred": 23,
+	"summarized": 14,
+	"finished": "2026-12-15T01:16:43.510Z",
+	"audioMinutes": 217
 }

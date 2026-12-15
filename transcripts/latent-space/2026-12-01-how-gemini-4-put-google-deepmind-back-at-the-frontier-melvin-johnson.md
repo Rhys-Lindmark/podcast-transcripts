@@ -12,7 +12,30 @@
   "description": "Google DeepMind’s Melvin Johnson and Omar Sanseviero join us at AI Engineer CODE to explain how Gemini 4 learns to do real engineering work. If you can watch, see the annotated video on YouTube ( https://youtu.be/RxhG9QCs7bI ) for the demos, slides, an... Full show notes and links",
   "transcriptSource": "feed (text/vtt)",
   "words": 5834,
-  "slug": "2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-frontier-melvin-johnson"
+  "slug": "2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-frontier-melvin-johnson",
+  "summary": "This episode is a conversation with Melvin Johnson, VP of post-training at Google DeepMind, and Omar Sanseviero, head of DX at Google DeepMind, recorded at AI Engineer CODE. They explain how Gemini 4 models are post-trained and launched, covering evals, RL environments, Antigravity, safety, calibration, and agentic coding.",
+  "takeaways": [
+    "Post-training should be judged on three axes—benchmark capabilities, desired behaviors, and usability—not just a benchmark table, according to Melvin Johnson.",
+    "Use early-access customer benchmarks and internally approximated versions of them instead of over-optimizing external benchmarks that can saturate every few weeks, Melvin Johnson said.",
+    "Evaluate long-horizon agentic quality with token efficiency, tool-call counts, looping likelihood, and time constraints, not only correctness, Melvin Johnson said.",
+    "When selecting RL environment or grader vendors, prioritize teams that can prompt models well, iterate quickly, and offer differentiated data or environments, according to Melvin Johnson.",
+    "Frontier Code is useful because it has large headroom and checks mergeability and real coding constraints; higher effort can sometimes make performance worse, the speakers noted.",
+    "Omar Sanseviero said Kaggle is evolving from a competitions platform into a benchmarking platform, and teams building environments can reach out to Ivan to explore collaboration.",
+    "Antigravity is the production harness and internal IDE used by roughly 100,000 Google engineers, so DeepMind co-designs training with it while also contributing to external harnesses, Melvin Johnson said.",
+    "Calibration and confidence should be trained explicitly so models are neither overconfident nor constantly punting, Melvin Johnson said."
+  ],
+  "topics": [
+    "evals",
+    "post-training",
+    "ai agents",
+    "developer tools",
+    "infrastructure"
+  ],
+  "guests": [
+    "Melvin Johnson",
+    "Omar Sanseviero"
+  ],
+  "summaryModel": "deepseek/deepseek-v4.1-flash-1017"
 }
 ---
 
@@ -20,7 +43,22 @@
 
 **Latent Space** · 2026-12-01 · 29 min · [Original episode](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/how_gemini_4_put_google_deepmind_back_at_the_frontier_melvin_johnson_omar_sanseviero)
 
-<sub>Transcript: feed (text/vtt). Machine-made, so check quotes against the episode.</sub>
+## Summary
+
+This episode is a conversation with Melvin Johnson, VP of post-training at Google DeepMind, and Omar Sanseviero, head of DX at Google DeepMind, recorded at AI Engineer CODE. They explain how Gemini 4 models are post-trained and launched, covering evals, RL environments, Antigravity, safety, calibration, and agentic coding.
+
+## Takeaways
+
+- Post-training should be judged on three axes—benchmark capabilities, desired behaviors, and usability—not just a benchmark table, according to Melvin Johnson.
+- Use early-access customer benchmarks and internally approximated versions of them instead of over-optimizing external benchmarks that can saturate every few weeks, Melvin Johnson said.
+- Evaluate long-horizon agentic quality with token efficiency, tool-call counts, looping likelihood, and time constraints, not only correctness, Melvin Johnson said.
+- When selecting RL environment or grader vendors, prioritize teams that can prompt models well, iterate quickly, and offer differentiated data or environments, according to Melvin Johnson.
+- Frontier Code is useful because it has large headroom and checks mergeability and real coding constraints; higher effort can sometimes make performance worse, the speakers noted.
+- Omar Sanseviero said Kaggle is evolving from a competitions platform into a benchmarking platform, and teams building environments can reach out to Ivan to explore collaboration.
+- Antigravity is the production harness and internal IDE used by roughly 100,000 Google engineers, so DeepMind co-designs training with it while also contributing to external harnesses, Melvin Johnson said.
+- Calibration and confidence should be trained explicitly so models are neither overconfident nor constantly punting, Melvin Johnson said.
+
+<sub>Transcript: feed (text/vtt). Summary and takeaways written by deepseek/deepseek-v4.1-flash-1017. Machine-made, so check quotes against the episode.</sub>
 
 ## Transcript
 

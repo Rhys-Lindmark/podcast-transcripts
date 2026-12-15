@@ -12,7 +12,31 @@
   "description": "What we’re reading from a year of recursive agents, self-distillation, and faster inference. At NeurIPS last year ( https://www.youtube.com/watch?v=T0mZJjl_dsA ), we talked with the alphaXiv team about finding good papers and making it easier to try th... Full show notes and links",
   "transcriptSource": "feed (text/vtt)",
   "words": 17622,
-  "slug": "2026-12-06-neurips-2026-preview-alphaxiv-s-top-100-papers-of-2026"
+  "slug": "2026-12-06-neurips-2026-preview-alphaxiv-s-top-100-papers-of-2026",
+  "summary": "Latent Space hosts Swyx and Vibhu are joined by the alphaXiv team — co-founders Rehan and Daniel plus CTO-role engineer Lino — to walk through their Top 100 Papers of 2026 list ahead of NeurIPS in Sydney. They go category by category (agents, reasoning/post-training, inference and systems, architectures, interpretability, open models, diffusion/flow, robotics and world models), explaining which one or two papers matter per area and what trends will spill into 2027.",
+  "takeaways": [
+    "alphaXiv built the Top 100 by seeding candidates from public readership counts on its platform, then having respected domain researchers filter out slop and add under-the-radar papers, plus roughly 30 NeurIPS highlights — Rehan.",
+    "The RLM paper is the year's most influential harness design because it treats context as an external variable with nested sub-agents, and it directly shaped Prime Intellect's Prime Agent and Anthropic's Claude Code dynamic workflows, per Daniel.",
+    "On-policy self-distillation is cheap but not the continual-learning silver bullet vendors pitched — the follow-up 'Limits of On-Policy Self-Distillation' paper shows models forget earlier tasks when trained sequentially, so discount data-flywheel claims (Rehan).",
+    "Fine-tuning with sampling sits between RL and SFT: prompt the base model to rewrite expert solutions in its own words, Monte Carlo-sample the traces, then SFT on them, avoiding the biased-teacher shortcuts of pure distillation (Rehan).",
+    "Agents can now write performant kernels across different hardware when given in-context examples of well-written kernels for that hardware (the HawkEye paper) — a capability that did not exist a year ago, per Lino and Rehan.",
+    "Diffusion is entering inference as a speculative-decoding drafter (dFlash, dSpark) rather than as an autoregressive replacement, and dFlash explicitly models contention from concurrent requests when proposing tokens ahead.",
+    "Loop transformers are not a free win: they help reasoning tasks and reduce parameters held in memory, but plain distinct layers beat looping on raw pre-training perplexity, so pick architecture per target metric (Rehan).",
+    "Sparse autoencoders run on a randomly initialized BERT still return above-random 'features' (the Dead Salmon result), so demand causal tests — can you predict what happens when you change a neuron — before believing interpretability claims (Lino)."
+  ],
+  "topics": [
+    "ai agents",
+    "research",
+    "inference",
+    "post-training",
+    "open models"
+  ],
+  "guests": [
+    "Rehan",
+    "Lino",
+    "Daniel"
+  ],
+  "summaryModel": "deepseek/deepseek-v4.1-flash-1017"
 }
 ---
 
@@ -20,7 +44,22 @@
 
 **Latent Space** · 2026-12-06 · 1 h 30 min · [Original episode](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/neurips_2026_preview_alphaxiv_s_top_100_papers_of_2026)
 
-<sub>Transcript: feed (text/vtt). Machine-made, so check quotes against the episode.</sub>
+## Summary
+
+Latent Space hosts Swyx and Vibhu are joined by the alphaXiv team — co-founders Rehan and Daniel plus CTO-role engineer Lino — to walk through their Top 100 Papers of 2026 list ahead of NeurIPS in Sydney. They go category by category (agents, reasoning/post-training, inference and systems, architectures, interpretability, open models, diffusion/flow, robotics and world models), explaining which one or two papers matter per area and what trends will spill into 2027.
+
+## Takeaways
+
+- alphaXiv built the Top 100 by seeding candidates from public readership counts on its platform, then having respected domain researchers filter out slop and add under-the-radar papers, plus roughly 30 NeurIPS highlights — Rehan.
+- The RLM paper is the year's most influential harness design because it treats context as an external variable with nested sub-agents, and it directly shaped Prime Intellect's Prime Agent and Anthropic's Claude Code dynamic workflows, per Daniel.
+- On-policy self-distillation is cheap but not the continual-learning silver bullet vendors pitched — the follow-up 'Limits of On-Policy Self-Distillation' paper shows models forget earlier tasks when trained sequentially, so discount data-flywheel claims (Rehan).
+- Fine-tuning with sampling sits between RL and SFT: prompt the base model to rewrite expert solutions in its own words, Monte Carlo-sample the traces, then SFT on them, avoiding the biased-teacher shortcuts of pure distillation (Rehan).
+- Agents can now write performant kernels across different hardware when given in-context examples of well-written kernels for that hardware (the HawkEye paper) — a capability that did not exist a year ago, per Lino and Rehan.
+- Diffusion is entering inference as a speculative-decoding drafter (dFlash, dSpark) rather than as an autoregressive replacement, and dFlash explicitly models contention from concurrent requests when proposing tokens ahead.
+- Loop transformers are not a free win: they help reasoning tasks and reduce parameters held in memory, but plain distinct layers beat looping on raw pre-training perplexity, so pick architecture per target metric (Rehan).
+- Sparse autoencoders run on a randomly initialized BERT still return above-random 'features' (the Dead Salmon result), so demand causal tests — can you predict what happens when you change a neuron — before believing interpretability claims (Lino).
+
+<sub>Transcript: feed (text/vtt). Summary and takeaways written by deepseek/deepseek-v4.1-flash-1017. Machine-made, so check quotes against the episode.</sub>
 
 ## Transcript
 

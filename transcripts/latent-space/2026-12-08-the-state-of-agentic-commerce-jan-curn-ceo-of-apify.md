@@ -12,7 +12,29 @@
   "description": "What if the first thing your agent buys is an API call? Say you want a list of events on Luma. Your agent finds a scraper that charges by the result. How much money should you give it when the whole point of running the scraper is to find out how many ... Full show notes and links",
   "transcriptSource": "feed (text/vtt)",
   "words": 5645,
-  "slug": "2026-12-08-the-state-of-agentic-commerce-jan-curn-ceo-of-apify"
+  "slug": "2026-12-08-the-state-of-agentic-commerce-jan-curn-ceo-of-apify",
+  "summary": "Jan Čurn, co-founder and CEO of Apify, joins the Latent Space host at AI Engineer to explain how his company runs a marketplace of roughly 100,000 agent-callable tools (\"actors\") behind a single API key, built mostly by a community of about 5,000 developers. The conversation covers why agentic payment volume is still tiny, how Apify's variable per-event billing makes agentic payment standards hard to adopt, and an ongoing security incident at the company.",
+  "takeaways": [
+    "Apify aggregates ~100,000 community-built tools from ~5,000 developers behind one API key, which Čurn frames as the \"OpenRouter for tools\" — a network position he argues can't be generated or replaced.",
+    "Apify pays roughly $2M per month to creators (4x last year) and is near $80M ARR growing ~3x year over year; Čurn says the marketplace's binding constraint is now demand, not supply.",
+    "Agentic payment rails are still prototype-stage: Čurn cites ~$1.5M global monthly volume for x402 and about $1,500 for Stripe/Tempo's MPP, so most Apify customers still subscribe by credit card and paste an API key once.",
+    "Apify shipped MPP support with Stripe early as a strategic bet because its tools bill variably (per event, per compute) rather than a fixed per-call fee, making the mapping to agentic payment standards non-trivial.",
+    "Čurn built Apify's billing system in-house rather than reshaping the business model around early Stripe Billing limits, and still runs it — including fixing a hardcoded cap of 1,000 invoices/day that was eventually hit and raised to 10,000.",
+    "Apify's agent-experience work is concrete: everything reachable over MCP in plain text without fluff, agent skills, and integrations with platforms like Lovable so a creator's tool is distributed everywhere on publish.",
+    "On security, Čurn says protecting systems is now effectively impossible given daily vulnerability disclosures; Apify does pen testing and holds SOC 2, and is handling an ongoing incident with immediate customer disclosure and a rework of large parts of its infrastructure.",
+    "Čurn argues that as the cost of writing software approaches zero, distribution and network effects become the durable moat — the reason he thinks Stripe paid a premium for OpenRouter."
+  ],
+  "topics": [
+    "ai agents",
+    "agentic commerce",
+    "pricing",
+    "marketplace",
+    "security"
+  ],
+  "guests": [
+    "Jan Čurn"
+  ],
+  "summaryModel": "deepseek/deepseek-v4.1-flash-1017"
 }
 ---
 
@@ -20,7 +42,22 @@
 
 **Latent Space** · 2026-12-08 · 24 min · [Original episode](https://latent.space/p/apify)
 
-<sub>Transcript: feed (text/vtt). Machine-made, so check quotes against the episode.</sub>
+## Summary
+
+Jan Čurn, co-founder and CEO of Apify, joins the Latent Space host at AI Engineer to explain how his company runs a marketplace of roughly 100,000 agent-callable tools ("actors") behind a single API key, built mostly by a community of about 5,000 developers. The conversation covers why agentic payment volume is still tiny, how Apify's variable per-event billing makes agentic payment standards hard to adopt, and an ongoing security incident at the company.
+
+## Takeaways
+
+- Apify aggregates ~100,000 community-built tools from ~5,000 developers behind one API key, which Čurn frames as the "OpenRouter for tools" — a network position he argues can't be generated or replaced.
+- Apify pays roughly $2M per month to creators (4x last year) and is near $80M ARR growing ~3x year over year; Čurn says the marketplace's binding constraint is now demand, not supply.
+- Agentic payment rails are still prototype-stage: Čurn cites ~$1.5M global monthly volume for x402 and about $1,500 for Stripe/Tempo's MPP, so most Apify customers still subscribe by credit card and paste an API key once.
+- Apify shipped MPP support with Stripe early as a strategic bet because its tools bill variably (per event, per compute) rather than a fixed per-call fee, making the mapping to agentic payment standards non-trivial.
+- Čurn built Apify's billing system in-house rather than reshaping the business model around early Stripe Billing limits, and still runs it — including fixing a hardcoded cap of 1,000 invoices/day that was eventually hit and raised to 10,000.
+- Apify's agent-experience work is concrete: everything reachable over MCP in plain text without fluff, agent skills, and integrations with platforms like Lovable so a creator's tool is distributed everywhere on publish.
+- On security, Čurn says protecting systems is now effectively impossible given daily vulnerability disclosures; Apify does pen testing and holds SOC 2, and is handling an ongoing incident with immediate customer disclosure and a rework of large parts of its infrastructure.
+- Čurn argues that as the cost of writing software approaches zero, distribution and network effects become the durable moat — the reason he thinks Stripe paid a premium for OpenRouter.
+
+<sub>Transcript: feed (text/vtt). Summary and takeaways written by deepseek/deepseek-v4.1-flash-1017. Machine-made, so check quotes against the episode.</sub>
 
 ## Transcript
 

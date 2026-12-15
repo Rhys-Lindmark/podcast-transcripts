@@ -12,7 +12,29 @@
   "description": "Devansh is the co-founder and head of AI at Irys, a legal AI platform, where he builds reasoning and retrieval systems for legal work. He is an AI researcher and the writer behind Artificial Intelligence Made Simple, covering AI infrastructure, reasoning, and applied machine learning. Dan and Devansh discuss why most companies may get more from organizing data and building agent infrastructure than from training their own models. Drawing on legal discovery, Devansh explains the difficulty of knowing what to search for across large collections and why experts need to inspect and steer AI reasoning. They examine Irys's Stateful Swarms project, shared memory, the tradeoffs between parallel and sequential work, and the cost and reliability of different models. Devansh also offers practical advice on organizing files and context maps, and discusses open questions in swarm maintenance, cybersecurity, and latent-space reasoning. Full episode notes Transcript Chapters (00:00) - Why most companies should not train their own models (05:55) - Organizing data and finding the right context (08:22) - Legal discovery and the problem of unknown unknowns (13:54) - When agent swarms help (17:39) - Shared state and swarm coordination (21:06) - Stateful Swarms and the legal benchmark (23:00) - Maintaining shared memory and agent message boards (26:08) - Choosing models for a swarm (29:21) - When model training can make sense (32:09) - Open-weight models and deployment costs (36:13) - Practical data organization and human oversight (40:00) - Maintaining reasoning state over time (40:59) - A tiered approach to cybersecurity (45:44) - Latent-space reasoning and future research ⠀ Links from the show -------------------- Irys Training Your Own Models is an Incredibly Stupid Idea Stateful Swarms Harvey LAB Antigravity Plannotator blackboard distillation ⠀ Guests ------- Devansh, Head of AI, Irys LinkedIn Artificial Intelligence Made Simple GitHub ⠀ Follow the podcast ------------------- LinkedIn Threads Instagram TikTok ⠀ Follow Dan Gerlanc ------------------- X LinkedIn Threads Bluesky",
   "transcriptSource": "feed (text/vtt)",
   "words": 7706,
-  "slug": "2026-12-01-why-you-shouldn-t-train-your-own-model"
+  "slug": "2026-12-01-why-you-shouldn-t-train-your-own-model",
+  "summary": "Devansh, co-founder and head of AI at Irys (a legal AI platform), argues that most companies should skip training their own models and instead invest in organizing their data and building agent infrastructure. He explains how Irys uses agent swarms and shared reasoning state to explore huge legal discovery corpora, and covers model selection, open-weight tradeoffs, human oversight, and cybersecurity.",
+  "takeaways": [
+    "Devansh's core claim: no AI researcher can guarantee that domain data gets encoded into model weights without disturbing other capabilities, so domain fine-tuning is a bad bet for most teams.",
+    "Organize data so a person with zero context could find any file by repeatedly running `ls` — Devansh says this matters more than model, harness, or tool choice.",
+    "Build a context map so the model knows where to look and what links to what; hand-annotate what must be right and let agents annotate the rest.",
+    "Externalize reasoning state into a shared persistent blackboard that all subagents read and write, rather than letting each subagent dump summaries back to the orchestrator — Irys open sourced this as Stateful Swarms.",
+    "Devansh reports ~90% of read tokens in a typical harness are spent re-reading things the system already knows, because subagents pass lossy summaries upward.",
+    "On the Harvey Labs benchmark, Irys took Gemini Flash from roughly 2-3% to 33% by changing only swarm orchestration, not the model — reportedly tripling Claude Opus/Fable's score at lower cost.",
+    "Don't assume swarms everywhere: sequential or strictly chronological work gets worse with parallel swarms, so match the tool to the problem shape.",
+    "Use a tiered model strategy — cheap models (Luna/Haiku tier) as always-on scouts, escalating to frontier models when a real problem is detected — and avoid high-variance models as orchestrators."
+  ],
+  "topics": [
+    "ai agents",
+    "infrastructure",
+    "evals",
+    "data organization",
+    "open source"
+  ],
+  "guests": [
+    "Devansh"
+  ],
+  "summaryModel": "deepseek/deepseek-v4.1-flash-1017"
 }
 ---
 
@@ -20,7 +42,22 @@
 
 **Agents and Engineers** · 2026-12-01 · 48 min · [Original episode](https://agentsandengineers.com/episodes/0027-why-you-shouldn-t-train-your-own-model/)
 
-<sub>Transcript: feed (text/vtt). Machine-made, so check quotes against the episode.</sub>
+## Summary
+
+Devansh, co-founder and head of AI at Irys (a legal AI platform), argues that most companies should skip training their own models and instead invest in organizing their data and building agent infrastructure. He explains how Irys uses agent swarms and shared reasoning state to explore huge legal discovery corpora, and covers model selection, open-weight tradeoffs, human oversight, and cybersecurity.
+
+## Takeaways
+
+- Devansh's core claim: no AI researcher can guarantee that domain data gets encoded into model weights without disturbing other capabilities, so domain fine-tuning is a bad bet for most teams.
+- Organize data so a person with zero context could find any file by repeatedly running `ls` — Devansh says this matters more than model, harness, or tool choice.
+- Build a context map so the model knows where to look and what links to what; hand-annotate what must be right and let agents annotate the rest.
+- Externalize reasoning state into a shared persistent blackboard that all subagents read and write, rather than letting each subagent dump summaries back to the orchestrator — Irys open sourced this as Stateful Swarms.
+- Devansh reports ~90% of read tokens in a typical harness are spent re-reading things the system already knows, because subagents pass lossy summaries upward.
+- On the Harvey Labs benchmark, Irys took Gemini Flash from roughly 2-3% to 33% by changing only swarm orchestration, not the model — reportedly tripling Claude Opus/Fable's score at lower cost.
+- Don't assume swarms everywhere: sequential or strictly chronological work gets worse with parallel swarms, so match the tool to the problem shape.
+- Use a tiered model strategy — cheap models (Luna/Haiku tier) as always-on scouts, escalating to frontier models when a real problem is detected — and avoid high-variance models as orchestrators.
+
+<sub>Transcript: feed (text/vtt). Summary and takeaways written by deepseek/deepseek-v4.1-flash-1017. Machine-made, so check quotes against the episode.</sub>
 
 ## Transcript
 

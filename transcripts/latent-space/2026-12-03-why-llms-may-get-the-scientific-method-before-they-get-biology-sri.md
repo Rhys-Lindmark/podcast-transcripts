@@ -12,7 +12,29 @@
   "description": "Could AI get good at choosing the next experiment before it understands what happens inside a cell? Octant co-founder and CEO Sri Kosuri joins Brandon Anderson and RJ Honicky to explain why he thinks the answer might be yes, and what that means for the... Full show notes and links",
   "transcriptSource": "feed (text/vtt)",
   "words": 19000,
-  "slug": "2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-sri"
+  "slug": "2026-12-03-why-llms-may-get-the-scientific-method-before-they-get-biology-sri",
+  "summary": "Sri Kosuri, co-founder and CEO of Octant, talks with Brandon Anderson and RJ Honicky about why LLMs may master the scientific method before they understand biology. He walks through Octant's high-throughput platform for building small molecule \"correctors,\" the OpenADMET blinded competition on small molecule safety prediction, and how he's building agentic loops for drug hunting.",
+  "takeaways": [
+    "Sri Kosuri argues data producers should build the models themselves rather than throwing data over the wall, because experimental subtleties (purification, normalization, assay artifacts) change what a model can learn.",
+    "Before building any predictive model, Kosuri asks what would actually change if you had a perfect oracle — he says most people can't articulate the downstream decision, which is a sign the model isn't worth building.",
+    "Octant deliberately does not develop new ML algorithms: it trains open-source models against its own data and bets the frontier will be open source within 6-24 months, so effort goes into better experiments instead.",
+    "Octant's platform combines deep mutational scanning of every variant of a gene in human cells with molecular multiplexing — barcoded reporters counted by sequencing — to run 10,000-20,000 experiments a week, roughly 250,000 analogs over a year for its rhodopsin program.",
+    "OpenADMET runs blinded competitions with a live leaderboard plus a fully held-out final test set, allows anonymous entries, and requires a model report for medal eligibility — the first competition drew ~400 groups when they hoped for 10.",
+    "Kosuri uses the competition as a vendor eval: when tool companies pitch him, he tells them to enter OpenADMET, and treats refusal as a reason to distrust the claim.",
+    "The agentic drug-hunting loop needs three layers — a program record (a giant program.md of series, budgets, assay costs), an execution layer, and a decision layer; Octant has built the first two and plans to test the third against its best human drug hunters.",
+    "Kosuri claims domain-specific RL environments matter because frontier labs get few cycles (a Ginkgo/OpenAI design project ran four cycles) while Octant can run ~500 platform cycles in the same period."
+  ],
+  "topics": [
+    "ai agents",
+    "evals",
+    "open science",
+    "biotech",
+    "rl environments"
+  ],
+  "guests": [
+    "Sri Kosuri"
+  ],
+  "summaryModel": "deepseek/deepseek-v4.1-flash-1017"
 }
 ---
 
@@ -20,7 +42,22 @@
 
 **Latent Space** · 2026-12-03 · 1 h 29 min · [Original episode](https://lspace.beehiiv.com/podcast/s/latent_space_the_ai_engineer_podcast/why_llms_may_get_the_scientific_method_before_they_get_biology_sri_kosuri_octant)
 
-<sub>Transcript: feed (text/vtt). Machine-made, so check quotes against the episode.</sub>
+## Summary
+
+Sri Kosuri, co-founder and CEO of Octant, talks with Brandon Anderson and RJ Honicky about why LLMs may master the scientific method before they understand biology. He walks through Octant's high-throughput platform for building small molecule "correctors," the OpenADMET blinded competition on small molecule safety prediction, and how he's building agentic loops for drug hunting.
+
+## Takeaways
+
+- Sri Kosuri argues data producers should build the models themselves rather than throwing data over the wall, because experimental subtleties (purification, normalization, assay artifacts) change what a model can learn.
+- Before building any predictive model, Kosuri asks what would actually change if you had a perfect oracle — he says most people can't articulate the downstream decision, which is a sign the model isn't worth building.
+- Octant deliberately does not develop new ML algorithms: it trains open-source models against its own data and bets the frontier will be open source within 6-24 months, so effort goes into better experiments instead.
+- Octant's platform combines deep mutational scanning of every variant of a gene in human cells with molecular multiplexing — barcoded reporters counted by sequencing — to run 10,000-20,000 experiments a week, roughly 250,000 analogs over a year for its rhodopsin program.
+- OpenADMET runs blinded competitions with a live leaderboard plus a fully held-out final test set, allows anonymous entries, and requires a model report for medal eligibility — the first competition drew ~400 groups when they hoped for 10.
+- Kosuri uses the competition as a vendor eval: when tool companies pitch him, he tells them to enter OpenADMET, and treats refusal as a reason to distrust the claim.
+- The agentic drug-hunting loop needs three layers — a program record (a giant program.md of series, budgets, assay costs), an execution layer, and a decision layer; Octant has built the first two and plans to test the third against its best human drug hunters.
+- Kosuri claims domain-specific RL environments matter because frontier labs get few cycles (a Ginkgo/OpenAI design project ran four cycles) while Octant can run ~500 platform cycles in the same period.
+
+<sub>Transcript: feed (text/vtt). Summary and takeaways written by deepseek/deepseek-v4.1-flash-1017. Machine-made, so check quotes against the episode.</sub>
 
 ## Transcript
 
