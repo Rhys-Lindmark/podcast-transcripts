@@ -13,7 +13,7 @@ Once a day, a GitHub Action ([`daily.yml`](.github/workflows/daily.yml)):
 1. Reads each RSS feed in [`feeds.json`](feeds.json) and finds episodes from the last 30 days that aren't here yet.
 2. Gets a transcript:
    - the show's own transcript, if the feed publishes one (`<podcast:transcript>`: JSON, VTT, SRT, HTML or text). Free.
-   - otherwise it downloads the audio, cuts it into 15-minute pieces with ffmpeg and transcribes them with Gemini 2.5 Flash Lite through OpenRouter, about $0.04 per hour of audio. Each run is capped at 240 minutes of audio, so at most about $0.16 a day.
+   - otherwise it downloads the audio, cuts it into 15-minute pieces with ffmpeg and transcribes them with Qwen3.8 Omni Flash (open weights) through OpenRouter, about $0.02 per hour of audio. Each piece is checked for transcription loops and cut-off text, and a bad piece is redone with a Gemini Flash Lite model. Each run is capped at 240 minutes of audio, so at most about $0.16 a day.
 3. Summarizes it with DeepSeek V4.1 Flash: a short summary, 4–8 concrete takeaways, topic tags, and real names for generic speaker labels like `SPEAKER_01`.
 4. Commits one Markdown file per episode to [`transcripts/`](transcripts/), builds the static site and deploys it to GitHub Pages. rhyslindmark.com proxies `/podcast-transcripts/` to it.
 

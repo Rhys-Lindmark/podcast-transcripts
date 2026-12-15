@@ -21,8 +21,8 @@ import { promisify } from 'node:util';
 import { createHash } from 'node:crypto';
 import path from 'node:path';
 import { XMLParser } from 'fast-xml-parser';
-import { pickTranscript, normalizeTranscript, decodeEntities, wordCount } from './lib/transcripts.mjs';
-import { transcribeChunk, summarize, applySpeakerNames, SUMMARY_MODEL } from './lib/llm.mjs';
+import { pickTranscript, normalizeTranscript, decodeEntities, wordCount, transcriptProblem, unifySpeakerNames } from './lib/transcripts.mjs';
+import { transcribeChunk, summarize, applySpeakerNames, SUMMARY_MODEL, TRANSCRIBE_MODELS } from './lib/llm.mjs';
 import { readEpisode, writeEpisode, slugify } from './lib/episodes.mjs';
 
 const run = promisify(execFile);
@@ -36,6 +36,7 @@ const MAX_AUDIO_MINUTES = Number(process.env.MAX_AUDIO_MINUTES || 240);
 const MAX_EPISODES = Number(process.env.MAX_EPISODES || 40);
 const MAX_ATTEMPTS = 3;
 const CHUNK_SECONDS = 900; // 15-minute pieces keep the model from drifting or stopping early
+const PARALLEL_PIECES = 4;
 const UA = 'podcast-transcripts/1.0 (+https://www.rhyslindmark.com/podcast-transcripts/)';
 const HAS_KEY = Boolean(process.env.OPENROUTER_API_KEY);
 
@@ -106,6 +107,27 @@ async function fromFeedTranscript(ep) {
 	return null;
 }
 
+// One piece of audio: try each model in turn until one gives text that looks
+// like real speech (not a loop, not cut short).
+async function transcribePiece({ mp3Base64, episode, part, parts, minutes }) {
+	const problems = [];
+	for (const model of TRANSCRIBE_MODELS) {
+		try {
+			const out = await transcribeChunk({ model, mp3Base64, episode, part, parts });
+			const problem = transcriptProblem(out.text, minutes, out.finish);
+			if (!problem) {
+				log(`  part ${part}/${parts}: ${wordCount(out.text)} words (${out.model})`);
+				return out;
+			}
+			problems.push(`${model}: ${problem}`);
+		} catch (err) {
+			problems.push(`${model}: ${err.message.slice(0, 120)}`);
+		}
+		log(`  part ${part}/${parts}: ${problems.at(-1)}; trying the next model`);
+	}
+	throw new Error(`part ${part} failed with every model (${problems.join('; ')})`);
+}
+
 async function fromAudio(ep, budget) {
 	if (!ep.audio) throw new Error('no audio enclosure');
 	const dir = path.join(TMP, ep.id);
@@ -118,25 +140,28 @@ async function fromAudio(ep, budget) {
 		const { stdout } = await run('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', src]);
 		const seconds = Math.round(Number(stdout.trim())) || ep.duration;
 		if (seconds / 60 > budget.left) throw new Error(`over budget (${Math.round(seconds / 60)} min, ${Math.round(budget.left)} left)`);
+		// Count it now: a piece that fails later has still been paid for.
+		budget.left -= seconds / 60;
+		budget.used += seconds / 60;
 		// 16 kHz mono at 24 kbps: plenty for speech, about 2.7 MB per 15 minutes.
 		await run('ffmpeg', ['-v', 'error', '-i', src, '-vn', '-ac', '1', '-ar', '16000', '-b:a', '24k', '-f', 'segment', '-segment_time', String(CHUNK_SECONDS), path.join(dir, 'part%03d.mp3')], { maxBuffer: 1 << 24 });
 		const parts = (await readdir(dir)).filter(f => f.startsWith('part')).sort();
-		const pieces = [];
+		const pieces = new Array(parts.length);
 		const models = new Set();
-		for (const [i, file] of parts.entries()) {
-			const mp3Base64 = (await readFile(path.join(dir, file))).toString('base64');
-			const previousTail = pieces.length ? pieces[pieces.length - 1].slice(-600) : '';
-			const out = await transcribeChunk({ mp3Base64, episode: ep, part: i + 1, parts: parts.length, previousTail });
-			const chunkMinutes = Math.min(CHUNK_SECONDS, seconds - i * CHUNK_SECONDS) / 60;
-			// Fewer than ~40 words a minute means the model stopped early or refused.
-			if (chunkMinutes > 2 && wordCount(out.text) < chunkMinutes * 40) throw new Error(`part ${i + 1} came back short (${wordCount(out.text)} words for ${chunkMinutes.toFixed(1)} min)`);
-			pieces.push(out.text);
-			models.add(out.model);
-			log(`  part ${i + 1}/${parts.length}: ${wordCount(out.text)} words (${out.model})`);
-		}
-		budget.left -= seconds / 60;
-		budget.used += seconds / 60;
-		return { transcript: pieces.join('\n\n'), source: `transcribed from audio (${[...models].join(', ')})`, duration: seconds };
+		// Pieces run a few at a time: the first-choice model takes ~2 min each.
+		let next = 0;
+		const worker = async () => {
+			while (next < parts.length) {
+				const i = next++;
+				const minutes = Math.min(CHUNK_SECONDS, seconds - i * CHUNK_SECONDS) / 60;
+				const mp3Base64 = (await readFile(path.join(dir, parts[i]))).toString('base64');
+				const out = await transcribePiece({ mp3Base64, episode: ep, part: i + 1, parts: parts.length, minutes });
+				pieces[i] = out.text;
+				models.add(out.model);
+			}
+		};
+		await Promise.all(Array.from({ length: Math.min(PARALLEL_PIECES, parts.length) }, worker));
+		return { transcript: unifySpeakerNames(pieces.join('\n\n')), source: `transcribed from audio (${[...models].join(', ')})`, duration: seconds };
 	} finally {
 		await rm(dir, { recursive: true, force: true });
 	}

@@ -1,199 +1,22 @@
 {
-	"started": "2026-12-15T01:22:00.578Z",
+	"started": "2026-12-15T02:48:09.802Z",
 	"hasKey": true,
 	"feeds": {
-		"scaling-devtools": {
-			"recent": 1
-		},
-		"community-pulse": {
-			"recent": 1
-		},
 		"heavybit": {
 			"recent": 3
-		},
-		"devtools-fm": {
-			"recent": 2
-		},
-		"dev-interrupted": {
-			"recent": 8
-		},
-		"latent-space": {
-			"recent": 17
-		},
-		"pragmatic-engineer": {
-			"recent": 5
-		},
-		"changelog-interviews": {
-			"recent": 4
-		},
-		"agents-and-engineers": {
-			"recent": 4
-		},
-		"software-engineering-daily": {
-			"recent": 8
-		},
-		"open-source-startup": {
-			"recent": 0
-		},
-		"business-of-open-source": {
-			"recent": 0
 		}
 	},
 	"added": [
 		{
-			"show": "Latent Space",
-			"title": "⚡ Silicon Valley Is Reward Hacking — Jessy Huang",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 27244
-		},
-		{
-			"show": "Software Engineering Daily",
-			"title": "Iroh and Rethinking the Networking Stack",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite, google/gemini-3.1-flash-lite)",
-			"words": 25409
-		},
-		{
-			"show": "Dev Interrupted",
-			"title": "Your next observability user is an agent | Grafana Labs' Jen Villa",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 13558
-		},
-		{
-			"show": "Changelog Interviews",
-			"title": "My wife made me build this",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 89864
-		},
-		{
-			"show": "Software Engineering Daily",
-			"title": "Mobile App Security in the Age of AI Attacks",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 19682
-		},
-		{
-			"show": "Dev Interrupted",
-			"title": "Measuring a software factory with LinearB | SmartSense's Gil Dror",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 18535
-		},
-		{
-			"show": "Software Engineering Daily",
-			"title": "Uber’s Approach to Running a Software Factory",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 12914
-		},
-		{
-			"show": "devtools.fm",
-			"title": "Devin Jameson - Foldkit",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 32746
-		},
-		{
-			"show": "Dev Interrupted",
-			"title": "Observe what doesn’t matter | Rapid7's Carl Eastman",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 43907
-		},
-		{
-			"show": "Software Engineering Daily",
-			"title": "Temporal and Durable Execution for AI Agents",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 8686
-		},
-		{
 			"show": "Heavybit Podcasts",
 			"title": "Ep. #47, When Coding Agents Choose the Stack with Caelean Barnes",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 5618
-		},
-		{
-			"show": "Changelog Interviews",
-			"title": "Warp bets on the software factory",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 62321
-		},
-		{
-			"show": "Dev Interrupted",
-			"title": "Deterministic logic and humans belong in your AI stack | n8n’s Jan Oberhauser",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 23222
-		},
-		{
-			"show": "Software Engineering Daily",
-			"title": "Steve Yegge on Building Software Factories",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 14632
-		},
-		{
-			"show": "Dev Interrupted",
-			"title": "Who watches the agents? Observability, evals, and guardrails at scale | Grafana Labs’ Devin Cheevers",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 5743
-		},
-		{
-			"show": "Changelog Interviews",
-			"title": "A seminal moment in computing",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 66749
-		},
-		{
-			"show": "Software Engineering Daily",
-			"title": "The Rise of the Software Factories",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 19211
-		},
-		{
-			"show": "Heavybit Podcasts",
-			"title": "Ep. #16, The Red Queen's Race with Jennifer Riggins",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 17702
-		},
-		{
-			"show": "Latent Space",
-			"title": "⚡️Anthropic: Know Before You IPO — Tanay Jaipuria, Wing VC",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 44886
-		},
-		{
-			"show": "Changelog Interviews",
-			"title": "Orbin' with Amp",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite, google/gemini-3.1-flash-lite)",
-			"words": 43007
-		},
-		{
-			"show": "The Pragmatic Engineer",
-			"title": "Software factories and code reviews with Harjot Gill",
-			"source": "feed (text/vtt)",
-			"words": 18943
-		},
-		{
-			"show": "Dev Interrupted",
-			"title": "You can’t blame AI for the code you ship | Freshworks’ Murali Swaminathan",
-			"source": "transcribed from audio (google/gemini-3.1-flash-lite, google/gemini-2.5-flash-lite)",
-			"words": 23555
-		},
-		{
-			"show": "Software Engineering Daily",
-			"title": "The Technical Interview Is Broken",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 9292
-		},
-		{
-			"show": "Heavybit Podcasts",
-			"title": "Ep. #94, How Ambitious Can We Be? with Obie Fernandez",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 5764
-		},
-		{
-			"show": "devtools.fm",
-			"title": "Josh Hobson - AG Studio",
-			"source": "transcribed from audio (google/gemini-2.5-flash-lite)",
-			"words": 8208
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 8478
 		}
 	],
 	"failed": [],
-	"deferred": 0,
-	"summarized": 1,
-	"finished": "2026-12-15T02:38:11.443Z",
-	"audioMinutes": 1283
+	"deferred": 2,
+	"summarized": 0,
+	"finished": "2026-12-15T02:49:21.922Z",
+	"audioMinutes": 42
 }

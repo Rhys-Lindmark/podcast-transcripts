@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       max_audio_minutes:
-        description: Audio to transcribe this run (cost cap; about $0.04 an hour)
+        description: Audio to transcribe this run (cost cap; about $0.02 an hour)
         default: '240'
       lookback_days:
         description: How many days back to look for episodes

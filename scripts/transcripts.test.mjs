@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { normalizeTranscript, pickTranscript } from './lib/transcripts.mjs';
+import { normalizeTranscript, pickTranscript, repeatShare, transcriptProblem, unifySpeakerNames } from './lib/transcripts.mjs';
 import { parseEpisode, renderMarkdown, slugify } from './lib/episodes.mjs';
 import { applySpeakerNames, genericLabels } from './lib/llm.mjs';
 
@@ -53,4 +53,23 @@ test('slugs are ascii and cut at a word', () => {
 	assert.equal(slugify('Héllo & Wörld: 🔬 AI'), 'hello-and-world-ai');
 	assert.ok(slugify('word '.repeat(40)).length <= 70);
 	assert.ok(!slugify('word '.repeat(40)).endsWith('-'));
+});
+
+test('loops and cut-off pieces are caught, real speech passes', () => {
+	const speech = Array.from({ length: 300 }, (_, i) => `word${i}`).join(' ');
+	assert.equal(transcriptProblem(speech, 2, 'stop'), '');
+	assert.match(transcriptProblem(speech + ' the, uh,'.repeat(200), 2, 'stop'), /repeats itself/);
+	assert.match(transcriptProblem(speech, 15, 'stop'), /too short/);
+	assert.match(transcriptProblem(speech, 2, 'length'), /output limit/);
+	assert.ok(repeatShare(speech) === 0);
+});
+
+test('a label is never given two people\'s names', () => {
+	assert.equal(applySpeakerNames('Host: hi', { Host: 'Ken Rimple and Jessica Kerr' }), 'Host: hi');
+	assert.equal(applySpeakerNames('Host: hi', { Host: 'Jessica Kerr' }), 'Jessica Kerr: hi');
+});
+
+test('first-name labels join the one matching full name', () => {
+	assert.equal(unifySpeakerNames('Brian: a\n\nBrian Douglas: b\n\nJo: c'), 'Brian Douglas: a\n\nBrian Douglas: b\n\nJo: c');
+	assert.equal(unifySpeakerNames('Ann: a\n\nAnn Lee: b\n\nAnn Ray: c'), 'Ann: a\n\nAnn Lee: b\n\nAnn Ray: c');
 });

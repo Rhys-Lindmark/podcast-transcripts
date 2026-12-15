@@ -107,3 +107,43 @@ export function decodeEntities(s) {
 export function wordCount(text) {
 	return (text.match(/\S+/g) || []).length;
 }
+
+// Share of 8-word runs that already appeared earlier in the text. Real speech
+// scores 0-2%; a transcriber stuck in a loop ("the, uh, the, uh, ...") or
+// repeating whole passages scores far higher.
+export function repeatShare(text) {
+	const w = String(text).toLowerCase().split(/\s+/).filter(Boolean);
+	if (w.length < 50) return 0;
+	const seen = new Set();
+	let repeats = 0;
+	for (let i = 0; i + 8 <= w.length; i++) {
+		const k = w.slice(i, i + 8).join(' ');
+		if (seen.has(k)) repeats++;
+		else seen.add(k);
+	}
+	return repeats / w.length;
+}
+
+// Why a transcribed piece of audio should be thrown away, or '' if it looks
+// like real speech. People speak about 120-220 words a minute.
+export function transcriptProblem(text, minutes, finish) {
+	const words = wordCount(text);
+	if (finish === 'length') return 'hit the output limit (usually a loop)';
+	if (minutes > 2 && words < minutes * 40) return `too short (${words} words for ${minutes.toFixed(1)} min)`;
+	if (minutes > 2 && words > minutes * 300) return `too long (${words} words for ${minutes.toFixed(1)} min, usually a loop)`;
+	const rep = repeatShare(text);
+	if (rep > 0.08) return `repeats itself (${Math.round(rep * 100)}% repeated)`;
+	return '';
+}
+
+// Pieces transcribed separately may call one person "Brian" in one place and
+// "Brian Douglas" in another. Use the full name when exactly one matches.
+export function unifySpeakerNames(transcript) {
+	const labels = [...new Set([...transcript.matchAll(/^([\p{L}][\p{L} .'’-]{0,60}):/gmu)].map(m => m[1]))];
+	let out = transcript;
+	for (const short of labels.filter(l => !l.includes(' '))) {
+		const full = labels.filter(l => l.startsWith(`${short} `));
+		if (full.length === 1) out = out.replace(new RegExp(`^${short}:`, 'gmu'), `${full[0]}:`);
+	}
+	return out;
+}
