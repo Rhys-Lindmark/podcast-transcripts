@@ -15,22 +15,34 @@
 		"source": "feed (text/vtt)"
 	},
 	"1b116015e8aca08b": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/devtools-fm/2026-11-30-devin-jameson-foldkit.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"2ad44c3b2ad5cafa": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/heavybit/2026-11-17-ep-94-how-ambitious-can-we-be-with-obie-fernandez.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"2bcb9e39669f152e": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-11-19-the-rise-of-the-software-factories.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"2e83d908f215d478": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/latent-space/2026-11-18-anthropic-know-before-you-ipo-tanay-jaipuria-wing-vc.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"2f75a3ad2fc8927e": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-12-03-mobile-app-security-in-the-age-of-ai-attacks.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"3913dfbeace080f4": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/changelog-interviews/2026-11-24-warp-bets-on-the-software-factory.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"3ca107541e55afeb": {
 		"status": "done",
@@ -38,10 +50,14 @@
 		"source": "feed (text/vtt)"
 	},
 	"3dae54492a3408e3": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/changelog-interviews/2026-11-20-a-seminal-moment-in-computing.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"46671e84723cc431": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/dev-interrupted/2026-11-24-deterministic-logic-and-humans-belong-in-your-ai-stack-n8n-s-jan.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"46e5c15971321630": {
 		"status": "done",
@@ -54,7 +70,9 @@
 		"source": "feed (text/vtt)"
 	},
 	"498f1325a106fd12": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-11-24-steve-yegge-on-building-software-factories.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"4bfffa7ddbde22b6": {
 		"status": "done",
@@ -67,7 +85,9 @@
 		"source": "feed (text/vtt)"
 	},
 	"5819cbadd457d694": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/changelog-interviews/2026-11-18-orbin-with-amp.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite, google/gemini-3.1-flash-lite)"
 	},
 	"5a3420db5c33689a": {
 		"status": "done",
@@ -85,7 +105,9 @@
 		"source": "feed (text/vtt)"
 	},
 	"831c00f0d5053201": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/dev-interrupted/2026-11-17-you-can-t-blame-ai-for-the-code-you-ship-freshworks-murali-swaminathan.md",
+		"source": "transcribed from audio (google/gemini-3.1-flash-lite, google/gemini-2.5-flash-lite)"
 	},
 	"860b200ac42b78d6": {
 		"status": "done",
@@ -113,10 +135,9 @@
 		"source": "feed (text/vtt)"
 	},
 	"9bdbe0d33d517fcf": {
-		"attempts": 1,
-		"lastError": "Unterminated string in JSON at position 1374 (line 1 column 1375)",
-		"lastTried": "2026-12-15T01:14:25.765Z",
-		"status": "failed"
+		"status": "done",
+		"path": "transcripts/pragmatic-engineer/2026-11-18-software-factories-and-code-reviews-with-harjot-gill.md",
+		"source": "feed (text/vtt)"
 	},
 	"9cce8859daa7400b": {
 		"status": "done",
@@ -124,7 +145,9 @@
 		"source": "feed (text/vtt)"
 	},
 	"a45762abfe7825dd": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/dev-interrupted/2026-12-04-your-next-observability-user-is-an-agent-grafana-labs-jen-villa.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"aa6ed3e3363ba79f": {
 		"status": "done",
@@ -132,10 +155,14 @@
 		"source": "feed (application/json)"
 	},
 	"af6ae9fbe34eafbc": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/changelog-interviews/2026-12-03-my-wife-made-me-build-this.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"b284fc8f4b967f38": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/devtools-fm/2026-11-16-josh-hobson-ag-studio.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"b2bdf85e201aa795": {
 		"status": "done",
@@ -143,7 +170,9 @@
 		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"b32d92fb293bae24": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-12-01-uber-s-approach-to-running-a-software-factory.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"be6e5ee016d8cf7f": {
 		"status": "done",
@@ -156,7 +185,9 @@
 		"source": "feed (text/vtt)"
 	},
 	"d142eba45c77a2b7": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/dev-interrupted/2026-11-28-observe-what-doesn-t-matter-rapid7-s-carl-eastman.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"d5d1d587582bfd13": {
 		"status": "done",
@@ -169,10 +200,14 @@
 		"source": "feed (text/vtt)"
 	},
 	"df6c1d2703573ccb": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-11-17-the-technical-interview-is-broken.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"e37f51fc3cbfc036": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/dev-interrupted/2026-12-01-measuring-a-software-factory-with-linearb-smartsense-s-gil-dror.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"e4b1239b04d6d899": {
 		"status": "done",
@@ -180,13 +215,14 @@
 		"source": "feed (text/vtt)"
 	},
 	"e4b3f3ffd7d6ae56": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/heavybit/2026-11-25-ep-47-when-coding-agents-choose-the-stack-with-caelean-barnes.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"e646094b72b67576": {
-		"attempts": 1,
-		"lastError": "Unterminated string in JSON at position 1199 (line 7 column 144)",
-		"lastTried": "2026-12-15T01:03:37.764Z",
-		"status": "failed"
+		"status": "done",
+		"path": "transcripts/latent-space/2026-12-13-silicon-valley-is-reward-hacking-jessy-huang.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"e682612d9c54eb2e": {
 		"status": "done",
@@ -194,7 +230,9 @@
 		"source": "feed (text/vtt)"
 	},
 	"e839e9e4c0bc4b14": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/dev-interrupted/2026-11-20-who-watches-the-agents-observability-evals-and-guardrails-at-scale.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"e95ae7f282f7013e": {
 		"status": "done",
@@ -202,13 +240,19 @@
 		"source": "feed (text/vtt)"
 	},
 	"efaaa1824f7bd6b9": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-12-08-iroh-and-rethinking-the-networking-stack.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite, google/gemini-3.1-flash-lite)"
 	},
 	"f18a555383da1782": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/heavybit/2026-11-19-ep-16-the-red-queen-s-race-with-jennifer-riggins.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"f30708ffb0ad964f": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-11-26-temporal-and-durable-execution-for-ai-agents.md",
+		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
 	"faa4a5eae8dc27fb": {
 		"status": "done",
