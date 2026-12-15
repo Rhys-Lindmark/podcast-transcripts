@@ -4,18 +4,60 @@
 		"path": "transcripts/agents-and-engineers/2026-11-17-from-a-20-contract-to-browser-automation-at-scale.md",
 		"source": "feed (text/vtt)"
 	},
+	"104714731bfddded": {
+		"status": "done",
+		"path": "transcripts/dev-interrupted/2026-12-11-observability-makes-running-agents-cheaper-at-scale-lexisnexis-risk.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+	},
 	"19260b38b0cdd695": {
 		"status": "done",
 		"path": "transcripts/latent-space/2026-11-26-how-clay-builds-gtm-agents-jeff-barg-head-of-ai.md",
 		"source": "feed (text/vtt)"
 	},
+	"1b116015e8aca08b": {
+		"status": "done",
+		"path": "transcripts/devtools-fm/2026-11-30-devin-jameson-foldkit.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+	},
 	"2ad44c3b2ad5cafa": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/heavybit/2026-11-17-ep-94-how-ambitious-can-we-be-with-obie-fernandez.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+	},
+	"2bcb9e39669f152e": {
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-11-19-the-rise-of-the-software-factories.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+	},
+	"2e83d908f215d478": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-11-18-anthropic-know-before-you-ipo-tanay-jaipuria-wing-vc.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+	},
+	"2f75a3ad2fc8927e": {
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-12-03-mobile-app-security-in-the-age-of-ai-attacks.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+	},
+	"3913dfbeace080f4": {
+		"status": "done",
+		"path": "transcripts/changelog-interviews/2026-11-24-warp-bets-on-the-software-factory.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
 	},
 	"3ca107541e55afeb": {
 		"status": "done",
 		"path": "transcripts/latent-space/2026-11-30-your-brain-is-not-ram-your-personality-is-in-the-wetware-viren-jain.md",
 		"source": "feed (text/vtt)"
+	},
+	"3dae54492a3408e3": {
+		"status": "done",
+		"path": "transcripts/changelog-interviews/2026-11-20-a-seminal-moment-in-computing.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+	},
+	"46671e84723cc431": {
+		"status": "done",
+		"path": "transcripts/dev-interrupted/2026-11-24-deterministic-logic-and-humans-belong-in-your-ai-stack-n8n-s-jan.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
 	},
 	"46e5c15971321630": {
 		"status": "done",
@@ -27,6 +69,11 @@
 		"path": "transcripts/pragmatic-engineer/2026-11-16-software-engineering-after-code-becomes-cheap-with-satya-nadella.md",
 		"source": "feed (text/vtt)"
 	},
+	"498f1325a106fd12": {
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-11-24-steve-yegge-on-building-software-factories.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+	},
 	"4bfffa7ddbde22b6": {
 		"status": "done",
 		"path": "transcripts/latent-space/2026-11-27-inside-the-ai-training-data-market-gabe-greenberg-g2i.md",
@@ -37,15 +84,30 @@
 		"path": "transcripts/latent-space/2026-12-07-robotics-for-personal-cell-therapy-with-batch-size-1-fred-parietti.md",
 		"source": "feed (text/vtt)"
 	},
+	"5819cbadd457d694": {
+		"status": "done",
+		"path": "transcripts/changelog-interviews/2026-11-18-orbin-with-amp.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+	},
 	"5a3420db5c33689a": {
 		"status": "done",
 		"path": "transcripts/latent-space/2026-12-10-inside-lovable-engineering-the-13b-vibe-coding-machine-a-latent-space.md",
 		"source": "feed (text/vtt)"
 	},
+	"5fb44383b001d92c": {
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-12-10-sed-news-nvidia-s-ceo-reversal-anthropic-s-ipo-and-git-at-agent-scale.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+	},
 	"7d5fbf70e000bf50": {
 		"status": "done",
 		"path": "transcripts/agents-and-engineers/2026-11-24-opinionated-stacks-as-guardrails-for-agents.md",
 		"source": "feed (text/vtt)"
+	},
+	"831c00f0d5053201": {
+		"status": "done",
+		"path": "transcripts/dev-interrupted/2026-11-17-you-can-t-blame-ai-for-the-code-you-ship-freshworks-murali-swaminathan.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
 	},
 	"860b200ac42b78d6": {
 		"status": "done",
@@ -56,6 +118,11 @@
 		"status": "done",
 		"path": "transcripts/latent-space/2026-11-19-why-linear-says-issue-tracking-is-dead-cristina-cordova-coo.md",
 		"source": "feed (text/vtt)"
+	},
+	"895b60370014370c": {
+		"status": "done",
+		"path": "transcripts/community-pulse/2026-12-11-the-evolution-of-devrel.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
 	},
 	"90b4a63d19822591": {
 		"status": "done",
@@ -77,15 +144,30 @@
 		"path": "transcripts/latent-space/2026-12-04-inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-and.md",
 		"source": "feed (text/vtt)"
 	},
+	"a45762abfe7825dd": {
+		"status": "done",
+		"path": "transcripts/dev-interrupted/2026-12-04-your-next-observability-user-is-an-agent-grafana-labs-jen-villa.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+	},
 	"aa6ed3e3363ba79f": {
 		"status": "done",
 		"path": "transcripts/scaling-devtools/2026-12-11-jeff-lindsay-inventor-of-webhooks-and-tom-hacohen-ceo-of-svix.md",
 		"source": "feed (application/json)"
 	},
+	"af6ae9fbe34eafbc": {
+		"status": "done",
+		"path": "transcripts/changelog-interviews/2026-12-03-my-wife-made-me-build-this.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+	},
 	"b284fc8f4b967f38": {
 		"status": "done",
 		"path": "transcripts/devtools-fm/2026-11-16-josh-hobson-ag-studio.md",
 		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
+	},
+	"b2bdf85e201aa795": {
+		"status": "done",
+		"path": "transcripts/dev-interrupted/2026-12-08-do-developers-trust-ai-yet-inside-the-2026-developer-survey-stack.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
 	},
 	"b32d92fb293bae24": {
 		"status": "done",
@@ -102,6 +184,11 @@
 		"path": "transcripts/latent-space/2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-frontier-melvin-johnson.md",
 		"source": "feed (text/vtt)"
 	},
+	"d142eba45c77a2b7": {
+		"status": "done",
+		"path": "transcripts/dev-interrupted/2026-11-28-observe-what-doesn-t-matter-rapid7-s-carl-eastman.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+	},
 	"d5d1d587582bfd13": {
 		"status": "done",
 		"path": "transcripts/latent-space/2026-12-04-deep-dive-on-grok-bot-1-0-lauren-tan-and-matt-palmer-spacexsi.md",
@@ -117,6 +204,11 @@
 		"path": "transcripts/software-engineering-daily/2026-11-17-the-technical-interview-is-broken.md",
 		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
+	"e37f51fc3cbfc036": {
+		"status": "done",
+		"path": "transcripts/dev-interrupted/2026-12-01-measuring-a-software-factory-with-linearb-smartsense-s-gil-dror.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+	},
 	"e4b1239b04d6d899": {
 		"status": "done",
 		"path": "transcripts/latent-space/2026-11-25-the-revolution-vs-the-renaissance-thariq-shihipar-openai.md",
@@ -125,6 +217,11 @@
 	"e4b3f3ffd7d6ae56": {
 		"status": "done",
 		"path": "transcripts/heavybit/2026-11-25-ep-47-when-coding-agents-choose-the-stack-with-caelean-barnes.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+	},
+	"e646094b72b67576": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-12-13-silicon-valley-is-reward-hacking-jessy-huang.md",
 		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
 	},
 	"e682612d9c54eb2e": {
@@ -142,8 +239,15 @@
 		"path": "transcripts/agents-and-engineers/2026-12-01-why-you-shouldn-t-train-your-own-model.md",
 		"source": "feed (text/vtt)"
 	},
+	"efaaa1824f7bd6b9": {
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-12-08-iroh-and-rethinking-the-networking-stack.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+	},
 	"f18a555383da1782": {
-		"attempts": 0
+		"status": "done",
+		"path": "transcripts/heavybit/2026-11-19-ep-16-the-red-queen-s-race-with-jennifer-riggins.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
 	},
 	"f30708ffb0ad964f": {
 		"status": "done",

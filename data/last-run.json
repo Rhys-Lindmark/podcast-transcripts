@@ -1,22 +1,181 @@
 {
-	"started": "2026-12-15T02:48:09.802Z",
+	"started": "2026-12-15T02:51:29.429Z",
 	"hasKey": true,
 	"feeds": {
+		"scaling-devtools": {
+			"recent": 1
+		},
+		"community-pulse": {
+			"recent": 1
+		},
 		"heavybit": {
 			"recent": 3
+		},
+		"devtools-fm": {
+			"recent": 2
+		},
+		"dev-interrupted": {
+			"recent": 8
+		},
+		"latent-space": {
+			"recent": 17
+		},
+		"pragmatic-engineer": {
+			"error": "GET https://api.substack.com/feed/podcast/458709.rss -> 403"
+		},
+		"changelog-interviews": {
+			"recent": 4
+		},
+		"agents-and-engineers": {
+			"recent": 4
+		},
+		"software-engineering-daily": {
+			"recent": 8
+		},
+		"open-source-startup": {
+			"recent": 0
+		},
+		"business-of-open-source": {
+			"recent": 0
 		}
 	},
 	"added": [
 		{
-			"show": "Heavybit Podcasts",
-			"title": "Ep. #47, When Coding Agents Choose the Stack with Caelean Barnes",
+			"show": "Latent Space",
+			"title": "⚡ Silicon Valley Is Reward Hacking — Jessy Huang",
 			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
-			"words": 8478
+			"words": 6417
+		},
+		{
+			"show": "Dev Interrupted",
+			"title": "Observability makes running agents cheaper at scale | LexisNexis Risk Solutions' Neil Wilson",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 7176
+		},
+		{
+			"show": "Community Pulse",
+			"title": "The Evolution of DevRel",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 7925
+		},
+		{
+			"show": "Software Engineering Daily",
+			"title": "SED News: NVIDIA’s CEO Reversal, Anthropic’s IPO, and Git at Agent Scale",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 9964
+		},
+		{
+			"show": "Dev Interrupted",
+			"title": "Do developers trust AI yet? Inside the 2026 Developer Survey | Stack Overflow's Erin Yepis",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 8320
+		},
+		{
+			"show": "Software Engineering Daily",
+			"title": "Iroh and Rethinking the Networking Stack",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 11352
+		},
+		{
+			"show": "Dev Interrupted",
+			"title": "Your next observability user is an agent | Grafana Labs' Jen Villa",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 5467
+		},
+		{
+			"show": "Changelog Interviews",
+			"title": "My wife made me build this",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 25735
+		},
+		{
+			"show": "Software Engineering Daily",
+			"title": "Mobile App Security in the Age of AI Attacks",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 7199
+		},
+		{
+			"show": "Dev Interrupted",
+			"title": "Measuring a software factory with LinearB | SmartSense's Gil Dror",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 7997
+		},
+		{
+			"show": "devtools.fm",
+			"title": "Devin Jameson - Foldkit",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 6469
+		},
+		{
+			"show": "Dev Interrupted",
+			"title": "Observe what doesn’t matter | Rapid7's Carl Eastman",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 6315
+		},
+		{
+			"show": "Changelog Interviews",
+			"title": "Warp bets on the software factory",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 18360
+		},
+		{
+			"show": "Dev Interrupted",
+			"title": "Deterministic logic and humans belong in your AI stack | n8n’s Jan Oberhauser",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 6865
+		},
+		{
+			"show": "Software Engineering Daily",
+			"title": "Steve Yegge on Building Software Factories",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 12016
+		},
+		{
+			"show": "Changelog Interviews",
+			"title": "A seminal moment in computing",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 12156
+		},
+		{
+			"show": "Software Engineering Daily",
+			"title": "The Rise of the Software Factories",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 6950
+		},
+		{
+			"show": "Heavybit Podcasts",
+			"title": "Ep. #16, The Red Queen's Race with Jennifer Riggins",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 4465
+		},
+		{
+			"show": "Latent Space",
+			"title": "⚡️Anthropic: Know Before You IPO — Tanay Jaipuria, Wing VC",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 9626
+		},
+		{
+			"show": "Changelog Interviews",
+			"title": "Orbin' with Amp",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 14240
+		},
+		{
+			"show": "Dev Interrupted",
+			"title": "You can’t blame AI for the code you ship | Freshworks’ Murali Swaminathan",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 6639
+		},
+		{
+			"show": "Heavybit Podcasts",
+			"title": "Ep. #94, How Ambitious Can We Be? with Obie Fernandez",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 7245
 		}
 	],
 	"failed": [],
-	"deferred": 2,
-	"summarized": 0,
-	"finished": "2026-12-15T02:49:21.922Z",
-	"audioMinutes": 42
+	"deferred": 0,
+	"summarized": 1,
+	"finished": "2026-12-15T03:19:17.287Z",
+	"audioMinutes": 1170
 }
