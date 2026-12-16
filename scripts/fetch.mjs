@@ -31,6 +31,7 @@ const ROOT = path.resolve(import.meta.dirname, '..');
 const TMP = path.join(ROOT, '.tmp');
 const STATE_FILE = path.join(ROOT, 'data', 'state.json');
 const RUN_FILE = path.join(ROOT, 'data', 'last-run.json');
+const FEED_STATUS_FILE = path.join(ROOT, 'data', 'feed-status.json');
 
 const LOOKBACK_DAYS = Number(process.env.LOOKBACK_DAYS || 30);
 const MAX_AUDIO_MINUTES = Number(process.env.MAX_AUDIO_MINUTES || 240);
@@ -62,8 +63,22 @@ async function get(url, { asText = true } = {}) {
 	return asText ? res.text() : res;
 }
 
+// Some hosts (Substack) now and then refuse a request from GitHub's servers
+// with a 403 or 429. Wait and ask again, at most twice; never more often.
+async function getFeed(url) {
+	for (let attempt = 1; ; attempt++) {
+		try {
+			return await get(url);
+		} catch (err) {
+			if (attempt >= 3 || !/-> (403|429|5\d\d)$/.test(err.message)) throw err;
+			log(`  ${err.message}; retrying in ${attempt * 30}s`);
+			await new Promise(r => setTimeout(r, attempt * 30_000));
+		}
+	}
+}
+
 async function readFeed(feed) {
-	const xml = await get(feed.url);
+	const xml = await getFeed(feed.url);
 	const channel = parser.parse(xml)?.rss?.channel;
 	if (!channel) throw new Error('not an RSS feed');
 	const cutoff = Date.now() - LOOKBACK_DAYS * 86400_000;
@@ -236,17 +251,26 @@ async function main() {
 	const report = { started: new Date().toISOString(), hasKey: HAS_KEY, feeds: {}, added: [], failed: [], deferred: 0, summarized: 0 };
 	if (!HAS_KEY) log('OPENROUTER_API_KEY not set: saving feed-provided transcripts only, no audio transcription or summaries.');
 
+	// When each feed last loaded, so the site can say when one has gone stale
+	// instead of quietly showing old episodes.
+	const feedStatus = JSON.parse(await readFile(FEED_STATUS_FILE, 'utf8').catch(() => '{}'));
 	let candidates = [];
 	for (const feed of feeds.filter(f => !process.env.ONLY_FEED || f.slug === process.env.ONLY_FEED)) {
+		const status = feedStatus[feed.slug] ||= {};
 		try {
 			const eps = await readFeed(feed);
 			report.feeds[feed.slug] = { recent: eps.length };
+			Object.assign(status, { lastOk: new Date().toISOString(), failures: 0 });
+			delete status.lastError;
 			candidates.push(...eps);
 		} catch (err) {
 			report.feeds[feed.slug] = { error: err.message };
+			Object.assign(status, { lastError: err.message, lastErrorAt: new Date().toISOString(), failures: (status.failures || 0) + 1 });
 			log(`feed ${feed.slug} failed: ${err.message}`);
+			if (process.env.GITHUB_ACTIONS) console.log(`::warning title=Feed failed: ${feed.name}::${err.message} (${status.failures} run(s) in a row; last loaded ${status.lastOk || 'never'})`);
 		}
 	}
+	await writeFile(FEED_STATUS_FILE, JSON.stringify(feedStatus, null, '\t') + '\n');
 
 	candidates = candidates
 		.filter(ep => state[ep.id]?.status !== 'done' && !(state[ep.id]?.attempts >= MAX_ATTEMPTS))
@@ -322,7 +346,7 @@ async function main() {
 	const line = `Added ${report.added.length}, failed ${report.failed.length}, deferred ${report.deferred}, summarized ${report.summarized}, transcribed ${report.audioMinutes} min of audio.`;
 	log(line);
 	if (process.env.GITHUB_STEP_SUMMARY) {
-		const md = [`### ${line}`, '', ...report.added.map(a => `- ✅ **${a.show}**: ${a.title} (${a.source})`), ...report.failed.map(f => `- ❌ **${f.show}**: ${f.title}: ${f.error}`)].join('\n');
+		const md = [`### ${line}`, '', ...report.added.map(a => `- ✅ **${a.show}**: ${a.title} (${a.source})`), ...report.failed.map(f => `- ❌ **${f.show}**: ${f.title}: ${f.error}`), ...Object.entries(report.feeds).filter(([, f]) => f.error).map(([slug, f]) => `- ⚠️ feed **${slug}** failed: ${f.error}`)].join('\n');
 		await writeFile(process.env.GITHUB_STEP_SUMMARY, md + '\n', { flag: 'a' });
 	}
 }

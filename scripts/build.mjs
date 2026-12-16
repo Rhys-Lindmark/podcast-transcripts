@@ -53,6 +53,7 @@ select{padding:.5rem;border:1px solid #ccc;border-radius:6px;background:#fff;col
 .tags{margin-top:.4rem}.tag{font-family:var(--sans);font-size:.75rem;color:var(--muted);margin-right:.6rem}
 .takeaways{background:var(--soft);padding:1rem 1.25rem 1rem 2rem;border-radius:8px}.takeaways li{margin:.35rem 0}
 .transcript p{margin:0 0 1rem}.transcript b{font-family:var(--sans);font-size:.85rem;font-weight:600}
+.stale{font-family:var(--sans);font-size:.85rem;background:#fdf6e3;border-left:3px solid #d9a400;padding:.4rem .75rem}
 .note{font-family:var(--sans);font-size:.8rem;color:var(--muted);border-left:3px solid var(--rule);padding-left:.75rem}
 footer{margin-top:4rem;border-top:1px solid var(--rule);padding-top:1rem}
 [hidden]{display:none!important}
@@ -101,7 +102,23 @@ ${ep.topics?.length ? `<div class="tags">${ep.topics.map(t => `<span class="tag"
 </article>`;
 }
 
-function indexPage(episodes, feeds, lastRun) {
+// Feeds that have not loaded for over a day, from data/feed-status.json.
+// A week of failures counts as paused.
+const DAY = 86400_000;
+function staleFeeds(feeds, feedStatus) {
+	const day = iso => (iso ? new Date(iso).toLocaleDateString('en-US', { month: 'short', day: 'numeric', timeZone: 'America/Los_Angeles' }) : 'never');
+	return feeds.flatMap(f => {
+		const st = feedStatus?.[f.slug];
+		if (!st?.lastError) return [];
+		const since = st.lastOk ? Date.now() - new Date(st.lastOk) : Infinity;
+		if (since < 1.5 * DAY) return [];
+		const paused = since > 7 * DAY;
+		const why = /-> 40[13]$/.test(st.lastError) ? 'its feed refuses automated requests' : 'its feed has not loaded';
+		return [{ ...f, paused, text: `${paused ? 'Paused' : 'Not updating'}: ${why} (last loaded ${day(st.lastOk)}, ${st.failures} failed check${st.failures === 1 ? '' : 's'} in a row).` }];
+	});
+}
+
+function indexPage(episodes, feeds, lastRun, stale) {
 	const shows = feeds.map(f => ({ ...f, n: episodes.filter(e => e.feed === f.slug).length })).filter(f => f.n);
 	const topicCounts = {};
 	for (const e of episodes) for (const t of e.topics || []) topicCounts[t] = (topicCounts[t] || 0) + 1;
@@ -114,6 +131,7 @@ function indexPage(episodes, feeds, lastRun) {
 <h1>Podcast Transcripts</h1>
 <p class="lede">What DevRel, devtools and AI-engineering people are saying on podcasts, as searchable text. Each episode gets a full transcript, a short summary and the concrete practices worth stealing.</p>
 <p class="small">${episodes.length} episodes · ${hours} hours · ${(words / 1000).toFixed(0)}k words from ${shows.length} shows${checked ? ` · checked for new episodes ${checked}` : ''}</p>
+${stale.map(f => `<p class="stale"><a href="${BASE}/${esc(f.slug)}/">${esc(f.name)}</a>: ${esc(f.text)}</p>`).join('\n')}
 <div class="controls">
 <input type="search" id="q" placeholder="Search titles, summaries, takeaways, guests…" aria-label="Search">
 <select id="show" aria-label="Show"><option value="">All shows</option>${shows.map(s => `<option value="${esc(s.slug)}">${esc(s.name)} (${s.n})</option>`).join('')}</select>
@@ -154,11 +172,12 @@ ${episodes.map(card).join('\n')}
 	return page({ title: 'Podcast Transcripts: DevRel, devtools and AI engineering', description: 'Daily transcripts, summaries and takeaways from DevRel, devtools and AI-engineering podcasts.', canonical: `${SITE}/`, body });
 }
 
-function showPage(feed, episodes) {
+function showPage(feed, episodes, stale) {
 	const body = `
 <div class="crumbs"><a href="${BASE}/">Podcast Transcripts</a></div>
 <h1>${esc(feed.name)}</h1>
 <p class="small">${episodes.length} episodes here${feed.site ? ` · <a href="${esc(feed.site)}">Show website</a>` : ''} · <a href="${esc(feed.url)}">RSS</a></p>
+${stale ? `<p class="stale">${esc(stale.text)}</p>` : ''}
 ${episodes.map(card).join('\n')}`;
 	return page({ title: `${feed.name} transcripts`, description: `Transcripts and takeaways from ${feed.name}.`, canonical: `${SITE}/${feed.slug}/`, body });
 }
@@ -241,13 +260,14 @@ async function write(rel, content) {
 
 const { feeds } = JSON.parse(await readFile(path.join(ROOT, 'feeds.json'), 'utf8'));
 const lastRun = JSON.parse(await readFile(path.join(ROOT, 'data', 'last-run.json'), 'utf8').catch(() => 'null'));
+const stale = staleFeeds(feeds, JSON.parse(await readFile(path.join(ROOT, 'data', 'feed-status.json'), 'utf8').catch(() => '{}')));
 const episodes = await loadEpisodes();
 
 await rm(path.join(ROOT, '_site'), { recursive: true, force: true });
-await write('index.html', indexPage(episodes, feeds, lastRun));
+await write('index.html', indexPage(episodes, feeds, lastRun, stale));
 for (const feed of feeds) {
 	const mine = episodes.filter(e => e.feed === feed.slug);
-	if (mine.length) await write(`${feed.slug}/index.html`, showPage(feed, mine));
+	if (mine.length) await write(`${feed.slug}/index.html`, showPage(feed, mine, stale.find(f => f.slug === feed.slug)));
 }
 for (const ep of episodes) {
 	await write(`${ep.feed}/${ep.slug}/index.html`, episodePage(ep));
@@ -257,6 +277,7 @@ await write('llms.txt', llmsTxt(episodes, feeds));
 await write('feed.xml', rss(episodes));
 await write('index.json', JSON.stringify({
 	updated: lastRun?.finished || null,
+	staleFeeds: stale.map(f => ({ slug: f.slug, name: f.name, paused: f.paused, status: f.text })),
 	episodes: episodes.map(({ transcript, md, ...m }) => ({ ...m, url: SITE + m.url.slice(BASE.length), markdown: SITE + m.mdUrl.slice(BASE.length) })),
 }, null, 1));
 console.log(`Built ${episodes.length} episodes into ${path.relative(ROOT, OUT)}/`);
