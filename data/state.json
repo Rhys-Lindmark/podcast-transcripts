@@ -99,6 +99,11 @@
 		"path": "transcripts/software-engineering-daily/2026-12-10-sed-news-nvidia-s-ceo-reversal-anthropic-s-ipo-and-git-at-agent-scale.md",
 		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
 	},
+	"79cd278612ce018f": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-12-15-how-harbor-became-the-standard-for-ai-agent-evals-alex-shaw-manifest.md",
+		"source": "feed (text/vtt)"
+	},
 	"7d5fbf70e000bf50": {
 		"status": "done",
 		"path": "transcripts/agents-and-engineers/2026-11-24-opinionated-stacks-as-guardrails-for-agents.md",
@@ -133,6 +138,11 @@
 		"status": "done",
 		"path": "transcripts/latent-space/2026-11-16-building-visual-intelligence-andreas-blattmann-and-dustin-podell.md",
 		"source": "feed (text/vtt)"
+	},
+	"96509fe159c5ccdd": {
+		"status": "done",
+		"path": "transcripts/heavybit/2026-12-15-ep-17-non-deterministic-abstraction-layer-with-vera-reynolds-and-reid.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
 	},
 	"9bdbe0d33d517fcf": {
 		"status": "done",
@@ -174,6 +184,11 @@
 		"path": "transcripts/software-engineering-daily/2026-12-01-uber-s-approach-to-running-a-software-factory.md",
 		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
 	},
+	"bda017dcc45cdd63": {
+		"status": "done",
+		"path": "transcripts/dev-interrupted/2026-12-15-inside-linearb-s-agentic-newsroom-at-dev-interrupted-season-6-finale.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+	},
 	"be6e5ee016d8cf7f": {
 		"status": "done",
 		"path": "transcripts/pragmatic-engineer/2026-12-02-how-ramp-builds-with-ai.md",
@@ -182,6 +197,11 @@
 	"cb59e4b9cdfdfd0f": {
 		"status": "done",
 		"path": "transcripts/latent-space/2026-12-01-how-gemini-4-put-google-deepmind-back-at-the-frontier-melvin-johnson.md",
+		"source": "feed (text/vtt)"
+	},
+	"cc799c17a54f42be": {
+		"status": "done",
+		"path": "transcripts/agents-and-engineers/2026-12-15-reviewing-the-4-000-line-pull-request.md",
 		"source": "feed (text/vtt)"
 	},
 	"d142eba45c77a2b7": {
@@ -238,6 +258,11 @@
 		"status": "done",
 		"path": "transcripts/agents-and-engineers/2026-12-01-why-you-shouldn-t-train-your-own-model.md",
 		"source": "feed (text/vtt)"
+	},
+	"ee8c04eae1c30ad8": {
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-12-15-python-3-15-and-the-future-of-the-language.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
 	},
 	"efaaa1824f7bd6b9": {
 		"status": "done",
