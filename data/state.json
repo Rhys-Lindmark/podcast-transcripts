@@ -1,4 +1,9 @@
 {
+	"0c0d4a037d4c0f5c": {
+		"status": "done",
+		"path": "transcripts/changelog-interviews/2026-12-15-let-detail-sweat-the-details.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+	},
 	"0d36f40af6b05f2e": {
 		"status": "done",
 		"path": "transcripts/agents-and-engineers/2026-11-17-from-a-20-contract-to-browser-automation-at-scale.md",
@@ -288,5 +293,10 @@
 		"status": "done",
 		"path": "transcripts/pragmatic-engineer/2026-12-09-building-a-bare-metal-cloud-provider-with-48-people-railway.md",
 		"source": "feed (text/vtt)"
+	},
+	"fdd5e2b3c1d6ddc8": {
+		"status": "done",
+		"path": "transcripts/heavybit/2026-12-16-ep-62-world-peace-with-shanea-leven.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
 	}
 }

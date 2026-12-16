@@ -1,5 +1,5 @@
 {
-	"started": "2026-12-16T06:41:52.613Z",
+	"started": "2026-12-16T21:56:31.746Z",
 	"hasKey": true,
 	"feeds": {
 		"scaling-devtools": {
@@ -9,7 +9,7 @@
 			"recent": 1
 		},
 		"heavybit": {
-			"recent": 4
+			"recent": 5
 		},
 		"devtools-fm": {
 			"recent": 1
@@ -18,13 +18,13 @@
 			"recent": 9
 		},
 		"latent-space": {
-			"recent": 18
+			"recent": 17
 		},
 		"pragmatic-engineer": {
 			"error": "GET https://api.substack.com/feed/podcast/458709.rss -> 403"
 		},
 		"changelog-interviews": {
-			"recent": 4
+			"recent": 5
 		},
 		"agents-and-engineers": {
 			"recent": 5
@@ -41,39 +41,21 @@
 	},
 	"added": [
 		{
-			"show": "Latent Space",
-			"title": "How Harbor Became the Standard for AI Agent Evals — Alex Shaw, Manifest",
-			"source": "feed (text/vtt)",
-			"words": 10976
-		},
-		{
-			"show": "Dev Interrupted",
-			"title": "Inside LinearB’s agentic newsroom at Dev Interrupted | Season 6 Finale",
-			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
-			"words": 6819
-		},
-		{
-			"show": "Software Engineering Daily",
-			"title": "Python 3.15 and the Future of the Language",
-			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
-			"words": 8212
-		},
-		{
-			"show": "Agents and Engineers",
-			"title": "Reviewing the 4,000-Line Pull Request",
-			"source": "feed (text/vtt)",
-			"words": 11660
-		},
-		{
 			"show": "Heavybit Podcasts",
-			"title": "Ep. #17, Non-Deterministic Abstraction Layer with Vera Reynolds and Reid Savage",
+			"title": "Ep. #62, World Peace with Shanea Leven",
 			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
-			"words": 8566
+			"words": 5430
+		},
+		{
+			"show": "Changelog Interviews",
+			"title": "Let Detail sweat the details",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 25837
 		}
 	],
 	"failed": [],
 	"deferred": 0,
 	"summarized": 0,
-	"finished": "2026-12-16T06:45:56.121Z",
-	"audioMinutes": 134
+	"finished": "2026-12-16T21:59:07.737Z",
+	"audioMinutes": 185
 }
