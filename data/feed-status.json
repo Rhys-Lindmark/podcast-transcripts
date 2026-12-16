@@ -26,7 +26,8 @@
 	"pragmatic-engineer": {
 		"lastError": "GET https://api.substack.com/feed/podcast/458709.rss -> 403",
 		"lastErrorAt": "2026-12-16T23:16:06.623Z",
-		"failures": 1
+		"failures": 1,
+		"lastOk": "2026-12-16T06:41:09.000Z"
 	},
 	"changelog-interviews": {
 		"lastOk": "2026-12-16T23:16:07.060Z",

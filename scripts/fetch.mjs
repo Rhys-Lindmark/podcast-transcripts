@@ -256,7 +256,7 @@ async function main() {
 	const feedStatus = JSON.parse(await readFile(FEED_STATUS_FILE, 'utf8').catch(() => '{}'));
 	let candidates = [];
 	for (const feed of feeds.filter(f => !process.env.ONLY_FEED || f.slug === process.env.ONLY_FEED)) {
-		const status = feedStatus[feed.slug] ||= {};
+		const status = feedStatus[feed.slug] ||= { trackedSince: new Date().toISOString() };
 		try {
 			const eps = await readFeed(feed);
 			report.feeds[feed.slug] = { recent: eps.length };

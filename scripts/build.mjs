@@ -110,11 +110,12 @@ function staleFeeds(feeds, feedStatus) {
 	return feeds.flatMap(f => {
 		const st = feedStatus?.[f.slug];
 		if (!st?.lastError) return [];
-		const since = st.lastOk ? Date.now() - new Date(st.lastOk) : Infinity;
+		// Before tracking began, assume it was fine: only count from then.
+		const since = Date.now() - new Date(st.lastOk || st.trackedSince || Date.now());
 		if (since < 1.5 * DAY) return [];
 		const paused = since > 7 * DAY;
 		const why = /-> 40[13]$/.test(st.lastError) ? 'its feed refuses automated requests' : 'its feed has not loaded';
-		return [{ ...f, paused, text: `${paused ? 'Paused' : 'Not updating'}: ${why} (last loaded ${day(st.lastOk)}, ${st.failures} failed check${st.failures === 1 ? '' : 's'} in a row).` }];
+		return [{ ...f, paused, text: `${paused ? 'Paused' : 'Not updating'}: ${why} (${st.lastOk ? `last loaded ${day(st.lastOk)}` : `failing since ${day(st.trackedSince)}`}, ${st.failures} failed check${st.failures === 1 ? '' : 's'} in a row).` }];
 	});
 }
 
