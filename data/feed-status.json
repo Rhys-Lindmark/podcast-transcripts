@@ -1,0 +1,51 @@
+{
+	"scaling-devtools": {
+		"lastOk": "2026-12-16T23:14:35.423Z",
+		"failures": 0
+	},
+	"community-pulse": {
+		"lastOk": "2026-12-16T23:14:35.537Z",
+		"failures": 0
+	},
+	"heavybit": {
+		"lastOk": "2026-12-16T23:14:35.900Z",
+		"failures": 0
+	},
+	"devtools-fm": {
+		"lastOk": "2026-12-16T23:14:36.000Z",
+		"failures": 0
+	},
+	"dev-interrupted": {
+		"lastOk": "2026-12-16T23:14:36.165Z",
+		"failures": 0
+	},
+	"latent-space": {
+		"lastOk": "2026-12-16T23:14:36.466Z",
+		"failures": 0
+	},
+	"pragmatic-engineer": {
+		"lastError": "GET https://api.substack.com/feed/podcast/458709.rss -> 403",
+		"lastErrorAt": "2026-12-16T23:16:06.623Z",
+		"failures": 1
+	},
+	"changelog-interviews": {
+		"lastOk": "2026-12-16T23:16:07.060Z",
+		"failures": 0
+	},
+	"agents-and-engineers": {
+		"lastOk": "2026-12-16T23:16:07.096Z",
+		"failures": 0
+	},
+	"software-engineering-daily": {
+		"lastOk": "2026-12-16T23:16:07.216Z",
+		"failures": 0
+	},
+	"open-source-startup": {
+		"lastOk": "2026-12-16T23:16:07.298Z",
+		"failures": 0
+	},
+	"business-of-open-source": {
+		"lastOk": "2026-12-16T23:16:07.348Z",
+		"failures": 0
+	}
+}
