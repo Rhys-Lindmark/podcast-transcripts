@@ -264,6 +264,11 @@
 		"path": "transcripts/agents-and-engineers/2026-12-01-why-you-shouldn-t-train-your-own-model.md",
 		"source": "feed (text/vtt)"
 	},
+	"ee8c04eae1c30ad8": {
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-12-15-python-3-15-and-the-future-of-the-language.md",
+		"source": "publisher (transcript file)"
+	},
 	"efaaa1824f7bd6b9": {
 		"status": "done",
 		"path": "transcripts/software-engineering-daily/2026-12-08-iroh-and-rethinking-the-networking-stack.md",
@@ -288,5 +293,10 @@
 		"status": "done",
 		"path": "transcripts/pragmatic-engineer/2026-12-09-building-a-bare-metal-cloud-provider-with-48-people-railway.md",
 		"source": "feed (text/vtt)"
+	},
+	"fdd5e2b3c1d6ddc8": {
+		"status": "done",
+		"path": "transcripts/heavybit/2026-12-16-ep-62-world-peace-with-shanea-leven.md",
+		"source": "publisher (episode page)"
 	}
 }

@@ -1,5 +1,5 @@
 {
-	"started": "2026-12-16T21:56:31.746Z",
+	"started": "2026-12-16T23:10:13.833Z",
 	"hasKey": true,
 	"feeds": {
 		"scaling-devtools": {
@@ -43,19 +43,19 @@
 		{
 			"show": "Heavybit Podcasts",
 			"title": "Ep. #62, World Peace with Shanea Leven",
-			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
-			"words": 5430
+			"source": "publisher (episode page)",
+			"words": 4871
 		},
 		{
-			"show": "Changelog Interviews",
-			"title": "Let Detail sweat the details",
-			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
-			"words": 25837
+			"show": "Software Engineering Daily",
+			"title": "Python 3.15 and the Future of the Language",
+			"source": "publisher (transcript file)",
+			"words": 7874
 		}
 	],
 	"failed": [],
 	"deferred": 0,
 	"summarized": 0,
-	"finished": "2026-12-16T21:59:07.737Z",
-	"audioMinutes": 185
+	"finished": "2026-12-16T23:10:25.939Z",
+	"audioMinutes": 0
 }
