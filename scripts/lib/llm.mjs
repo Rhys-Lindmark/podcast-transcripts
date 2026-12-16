@@ -77,7 +77,8 @@ export async function transcribeChunk({ model, mp3Base64, episode, part, parts }
 // when it did not know names.
 export function genericLabels(transcript) {
 	const found = new Set();
-	for (const m of transcript.matchAll(/^((?:SPEAKER|Speaker)[ _]?\d+|Host|Guest|Guest \d+):/gm)) found.add(m[1]);
+	// Two or three capitals are initials (SE Daily writes "JG:").
+	for (const m of transcript.matchAll(/^((?:SPEAKER|Speaker)[ _]?\d+|Host|Guest|Guest \d+|[A-Z]{2,3}):/gm)) found.add(m[1]);
 	return [...found];
 }
 

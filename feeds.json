@@ -6,7 +6,7 @@
     { "slug": "heavybit", "name": "Heavybit Podcasts", "url": "https://www.heavybit.com/category/library/podcasts/feed/feed.rss", "site": "https://www.heavybit.com/library/podcasts" },
     { "slug": "devtools-fm", "name": "devtools.fm", "url": "https://anchor.fm/s/dd6922b4/podcast/rss", "site": "https://www.devtools.fm" },
     { "slug": "dev-interrupted", "name": "Dev Interrupted", "url": "https://rss.buzzsprout.com/1422892.rss", "site": "https://devinterrupted.substack.com" },
-    { "slug": "latent-space", "name": "Latent Space", "url": "https://podcast.latent.space/feed.xml", "site": "https://www.latent.space" },
+    { "slug": "latent-space", "name": "Latent Space", "url": "https://podcast.latent.space/feed.xml", "site": "https://www.latent.space", "postsFeed": "https://www.latent.space/feed" },
     { "slug": "pragmatic-engineer", "name": "The Pragmatic Engineer", "url": "https://api.substack.com/feed/podcast/458709.rss", "site": "https://newsletter.pragmaticengineer.com/podcast" },
     { "slug": "changelog-interviews", "name": "Changelog Interviews", "url": "https://changelog.com/interviews/feed", "site": "https://changelog.com/podcast" },
     { "slug": "agents-and-engineers", "name": "Agents and Engineers", "url": "https://feeds.transistor.fm/agentsandengineers" },

@@ -139,11 +139,13 @@ export function transcriptProblem(text, minutes, finish) {
 // Pieces transcribed separately may call one person "Brian" in one place and
 // "Brian Douglas" in another. Use the full name when exactly one matches.
 export function unifySpeakerNames(transcript) {
-	const labels = [...new Set([...transcript.matchAll(/^([\p{L}][\p{L} .'’-]{0,60}):/gmu)].map(m => m[1]))];
+	const labels = [...new Set([...transcript.matchAll(/^([\p{L}][\p{L} .'’"“”-]{0,60}):/gmu)].map(m => m[1]))];
 	let out = transcript;
 	for (const short of labels.filter(l => !l.includes(' '))) {
-		const full = labels.filter(l => l.startsWith(`${short} `));
-		if (full.length === 1) out = out.replace(new RegExp(`^${short}:`, 'gmu'), `${full[0]}:`);
+		// "Jess" also matches 'Jessica "Jess" Kerr'.
+		const word = new RegExp(`(^|[\\s"“])${short}($|[\\s"”])`, 'u');
+		const full = labels.filter(l => l !== short && l.includes(' ') && word.test(l));
+		if (full.length === 1) out = out.replace(new RegExp(`^${short}:`, 'gmu'), () => `${full[0]}:`);
 	}
 	return out;
 }

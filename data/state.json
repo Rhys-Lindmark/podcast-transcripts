@@ -27,12 +27,12 @@
 	"2ad44c3b2ad5cafa": {
 		"status": "done",
 		"path": "transcripts/heavybit/2026-11-17-ep-94-how-ambitious-can-we-be-with-obie-fernandez.md",
-		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+		"source": "publisher (episode page)"
 	},
 	"2bcb9e39669f152e": {
 		"status": "done",
 		"path": "transcripts/software-engineering-daily/2026-11-19-the-rise-of-the-software-factories.md",
-		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+		"source": "publisher (transcript file)"
 	},
 	"2e83d908f215d478": {
 		"status": "done",
@@ -42,7 +42,7 @@
 	"2f75a3ad2fc8927e": {
 		"status": "done",
 		"path": "transcripts/software-engineering-daily/2026-12-03-mobile-app-security-in-the-age-of-ai-attacks.md",
-		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+		"source": "publisher (transcript file)"
 	},
 	"3913dfbeace080f4": {
 		"status": "done",
@@ -77,7 +77,7 @@
 	"498f1325a106fd12": {
 		"status": "done",
 		"path": "transcripts/software-engineering-daily/2026-11-24-steve-yegge-on-building-software-factories.md",
-		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+		"source": "publisher (transcript file)"
 	},
 	"4bfffa7ddbde22b6": {
 		"status": "done",
@@ -102,7 +102,7 @@
 	"5fb44383b001d92c": {
 		"status": "done",
 		"path": "transcripts/software-engineering-daily/2026-12-10-sed-news-nvidia-s-ceo-reversal-anthropic-s-ipo-and-git-at-agent-scale.md",
-		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+		"source": "publisher (transcript file)"
 	},
 	"79cd278612ce018f": {
 		"status": "done",
@@ -147,7 +147,7 @@
 	"96509fe159c5ccdd": {
 		"status": "done",
 		"path": "transcripts/heavybit/2026-12-15-ep-17-non-deterministic-abstraction-layer-with-vera-reynolds-and-reid.md",
-		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+		"source": "publisher (episode page)"
 	},
 	"9bdbe0d33d517fcf": {
 		"status": "done",
@@ -187,7 +187,7 @@
 	"b32d92fb293bae24": {
 		"status": "done",
 		"path": "transcripts/software-engineering-daily/2026-12-01-uber-s-approach-to-running-a-software-factory.md",
-		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
+		"source": "publisher (transcript file)"
 	},
 	"bda017dcc45cdd63": {
 		"status": "done",
@@ -227,7 +227,7 @@
 	"df6c1d2703573ccb": {
 		"status": "done",
 		"path": "transcripts/software-engineering-daily/2026-11-17-the-technical-interview-is-broken.md",
-		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
+		"source": "publisher (transcript file)"
 	},
 	"e37f51fc3cbfc036": {
 		"status": "done",
@@ -242,7 +242,7 @@
 	"e4b3f3ffd7d6ae56": {
 		"status": "done",
 		"path": "transcripts/heavybit/2026-11-25-ep-47-when-coding-agents-choose-the-stack-with-caelean-barnes.md",
-		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+		"source": "publisher (episode page)"
 	},
 	"e646094b72b67576": {
 		"status": "done",
@@ -264,25 +264,20 @@
 		"path": "transcripts/agents-and-engineers/2026-12-01-why-you-shouldn-t-train-your-own-model.md",
 		"source": "feed (text/vtt)"
 	},
-	"ee8c04eae1c30ad8": {
-		"status": "done",
-		"path": "transcripts/software-engineering-daily/2026-12-15-python-3-15-and-the-future-of-the-language.md",
-		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
-	},
 	"efaaa1824f7bd6b9": {
 		"status": "done",
 		"path": "transcripts/software-engineering-daily/2026-12-08-iroh-and-rethinking-the-networking-stack.md",
-		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+		"source": "publisher (transcript file)"
 	},
 	"f18a555383da1782": {
 		"status": "done",
 		"path": "transcripts/heavybit/2026-11-19-ep-16-the-red-queen-s-race-with-jennifer-riggins.md",
-		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+		"source": "publisher (episode page)"
 	},
 	"f30708ffb0ad964f": {
 		"status": "done",
 		"path": "transcripts/software-engineering-daily/2026-11-26-temporal-and-durable-execution-for-ai-agents.md",
-		"source": "transcribed from audio (google/gemini-2.5-flash-lite)"
+		"source": "publisher (transcript file)"
 	},
 	"faa4a5eae8dc27fb": {
 		"status": "done",
@@ -293,10 +288,5 @@
 		"status": "done",
 		"path": "transcripts/pragmatic-engineer/2026-12-09-building-a-bare-metal-cloud-provider-with-48-people-railway.md",
 		"source": "feed (text/vtt)"
-	},
-	"fdd5e2b3c1d6ddc8": {
-		"status": "done",
-		"path": "transcripts/heavybit/2026-12-16-ep-62-world-peace-with-shanea-leven.md",
-		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
 	}
 }

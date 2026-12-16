@@ -24,6 +24,7 @@ import { XMLParser } from 'fast-xml-parser';
 import { pickTranscript, normalizeTranscript, decodeEntities, wordCount, transcriptProblem, unifySpeakerNames } from './lib/transcripts.mjs';
 import { transcribeChunk, summarize, applySpeakerNames, SUMMARY_MODEL, TRANSCRIBE_MODELS } from './lib/llm.mjs';
 import { readEpisode, writeEpisode, slugify } from './lib/episodes.mjs';
+import { transcriptLinks, transcriptAfterHeading, normalizeTextTranscript, decodeText, sameTitle } from './lib/publisher.mjs';
 
 const run = promisify(execFile);
 const ROOT = path.resolve(import.meta.dirname, '..');
@@ -107,6 +108,62 @@ async function fromFeedTranscript(ep) {
 	return null;
 }
 
+// A transcript checked like our own: long enough, and not looped or padded.
+function usable(ep, transcript) {
+	const minWords = ep.duration ? Math.min(800, ep.duration / 60 * 40) : 300;
+	if (wordCount(transcript) < minWords) return `too short (${wordCount(transcript)} words)`;
+	return ep.duration ? transcriptProblem(transcript, ep.duration / 60, 'stop') : '';
+}
+
+// Newsletter feeds (feeds.json "postsFeed") whose posts carry transcripts,
+// fetched once a run.
+const postFeeds = new Map();
+async function postsFrom(url) {
+	if (!postFeeds.has(url)) {
+		postFeeds.set(url, get(url).then(xml => arr(parser.parse(xml)?.rss?.channel?.item).map(item => ({
+			title: text(item.title), html: text(item['content:encoded']), link: text(item.link),
+		}))).catch(err => { log(`  posts feed ${url} failed: ${err.message}`); return []; }));
+	}
+	return postFeeds.get(url);
+}
+
+// The publisher's own transcript: a file linked from the episode page, a
+// "Transcript" section on that page, or the matching newsletter post.
+async function fromPublisher(ep, feed) {
+	const tried = [];
+	if (/^https?:/.test(ep.link || '') && ep.link !== feed?.site) {
+		try {
+			const html = await get(ep.link);
+			for (const url of transcriptLinks(html, ep.link)) {
+				const res = await get(url, { asText: false });
+				const transcript = normalizeTextTranscript(decodeText(new Uint8Array(await res.arrayBuffer())));
+				const problem = usable(ep, transcript);
+				if (!problem) return { transcript: unifySpeakerNames(transcript), source: 'publisher (transcript file)', transcriptUrl: url };
+				tried.push(`file ${problem}`);
+			}
+			const fromPage = transcriptAfterHeading(html);
+			if (fromPage) {
+				const problem = usable(ep, fromPage);
+				if (!problem) return { transcript: unifySpeakerNames(fromPage), source: 'publisher (episode page)', transcriptUrl: ep.link };
+				tried.push(`page ${problem}`);
+			}
+		} catch (err) {
+			tried.push(`page ${err.message.slice(0, 80)}`);
+		}
+	}
+	if (feed?.postsFeed) {
+		const post = (await postsFrom(feed.postsFeed)).find(p => sameTitle(p.title, ep.title));
+		const fromPost = post && transcriptAfterHeading(post.html);
+		if (fromPost) {
+			const problem = usable(ep, fromPost);
+			if (!problem) return { transcript: unifySpeakerNames(fromPost), source: 'publisher (newsletter post)', transcriptUrl: post.link };
+			tried.push(`post ${problem}`);
+		}
+	}
+	if (tried.length) log(`  publisher transcript not usable: ${tried.join('; ')}`);
+	return null;
+}
+
 // One piece of audio: try each model in turn until one gives text that looks
 // like real speech (not a loop, not cut short).
 async function transcribePiece({ mp3Base64, episode, part, parts, minutes }) {
@@ -173,6 +230,7 @@ async function loadState() {
 
 async function main() {
 	const { feeds } = JSON.parse(await readFile(path.join(ROOT, 'feeds.json'), 'utf8'));
+	const feedsBySlug = Object.fromEntries(feeds.map(f => [f.slug, f]));
 	const state = await loadState();
 	const budget = { left: HAS_KEY ? MAX_AUDIO_MINUTES : 0, used: 0 };
 	const report = { started: new Date().toISOString(), hasKey: HAS_KEY, feeds: {}, added: [], failed: [], deferred: 0, summarized: 0 };
@@ -200,7 +258,8 @@ async function main() {
 		log(`${ep.show} — ${ep.title} (${ep.date})`);
 		const entry = state[ep.id] ||= { attempts: 0 };
 		try {
-			let got = await fromFeedTranscript(ep);
+			let got = await fromFeedTranscript(ep) || await fromPublisher(ep, feedsBySlug[ep.feed]);
+			if (got) log(`  using ${got.source}`);
 			if (!got) {
 				if (!HAS_KEY) { log('  no feed transcript; needs a key to transcribe, leaving for later'); report.deferred++; continue; }
 				if (budget.left <= 0 || (ep.duration && ep.duration / 60 > budget.left)) { log('  audio budget used up for this run, leaving for tomorrow'); report.deferred++; continue; }
@@ -209,7 +268,7 @@ async function main() {
 			const record = {
 				id: ep.id, feed: ep.feed, show: ep.show, title: ep.title, date: ep.date, published: ep.published,
 				link: ep.link, audio: ep.audio, duration: got.duration || ep.duration,
-				description: ep.description, transcriptSource: got.source, words: wordCount(got.transcript),
+				description: ep.description, transcriptSource: got.source, ...(got.transcriptUrl && { transcriptUrl: got.transcriptUrl }), words: wordCount(got.transcript),
 				slug: `${ep.date}-${slugify(ep.title)}`,
 			};
 			let transcript = got.transcript;

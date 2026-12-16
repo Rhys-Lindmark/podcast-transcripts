@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { normalizeTranscript, pickTranscript, repeatShare, transcriptProblem, unifySpeakerNames } from './lib/transcripts.mjs';
 import { parseEpisode, renderMarkdown, slugify } from './lib/episodes.mjs';
 import { applySpeakerNames, genericLabels } from './lib/llm.mjs';
+import { transcriptAfterHeading, transcriptLinks, normalizeTextTranscript, sameTitle } from './lib/publisher.mjs';
 
 test('VTT voice tags become speaker turns and same-speaker cues merge', () => {
 	const vtt = `WEBVTT
@@ -72,4 +73,22 @@ test('a label is never given two people\'s names', () => {
 test('first-name labels join the one matching full name', () => {
 	assert.equal(unifySpeakerNames('Brian: a\n\nBrian Douglas: b\n\nJo: c'), 'Brian Douglas: a\n\nBrian Douglas: b\n\nJo: c');
 	assert.equal(unifySpeakerNames('Ann: a\n\nAnn Lee: b\n\nAnn Ray: c'), 'Ann: a\n\nAnn Lee: b\n\nAnn Ray: c');
+	assert.equal(unifySpeakerNames('Jess: a\n\nJessica "Jess" Kerr: b'), 'Jessica "Jess" Kerr: a\n\nJessica "Jess" Kerr: b');
+});
+
+test('publisher transcript: section after a "Transcript" heading', () => {
+	const html = `<h2>Show notes</h2><p>Links</p><div><h3 class="x">Transcript</h3></div>
+		<p><strong>Obie Fernandez:</strong> Hello there.</p><p><b>0:00</b> Next bit &amp; more.</p>
+		<h2>Chapter two</h2><p>Still the transcript.</p><p><i>Automatically transcribed from the revised edit.</i></p><h3>More episodes</h3><p>Not this</p>`;
+	assert.equal(transcriptAfterHeading(html), 'Obie Fernandez: Hello there.\n\nNext bit & more.\n\nStill the transcript.');
+	assert.equal(transcriptAfterHeading('<h2>Notes</h2><p>x</p>'), '');
+});
+
+test('publisher transcript: linked .txt file, SE Daily style', () => {
+	const html = '<a class="b" href="https://e.com/wp-content/uploads/SED1974-HackerRank.txt" download><span>Download the transcript</span></a><a href="/notes.txt">Notes</a>';
+	assert.deepEqual(transcriptLinks(html, 'https://e.com/p/'), ['https://e.com/wp-content/uploads/SED1974-HackerRank.txt']);
+	const body = 'EPISODE 1974\n�\n[INTRODUCTION]\n�\n[0:00:00] ANNOUNCER: The interview.\n�\n[0:01:02] JOSH GOLDBERG: Welcome.\n[END]';
+	assert.equal(normalizeTextTranscript(body), 'Announcer: The interview.\n\nJosh Goldberg: Welcome.');
+	assert.ok(sameTitle('⚡ Silicon Valley Is Reward Hacking — Jessy Huang', 'Silicon Valley is Reward Hacking - Jessy Huang'));
+	assert.ok(!sameTitle('Episode 1', 'Episode 12'));
 });

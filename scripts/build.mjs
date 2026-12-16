@@ -78,9 +78,10 @@ ${extraHead}
 <body><main>
 ${body}
 <footer>
-Updated daily by a <a href="${REPO}">public pipeline</a>: it reads each show's RSS feed, uses the show's own transcript when it publishes one and transcribes the audio when it doesn't, then summarizes.
+Updated daily by a <a href="${REPO}">public pipeline</a>: it reads each show's RSS feed, uses the show's own transcript when it publishes one (in the feed or on its site) and transcribes the audio when it doesn't, then summarizes.
 Machine-made, so check quotes against the original episode. Every page links to it.
 For agents: <a href="${BASE}/llms.txt">llms.txt</a> · <a href="${BASE}/index.json">index.json</a> · every episode as <code>.md</code>. <a href="${BASE}/feed.xml">RSS</a>.
+Also see: AI Engineer conference talks, with transcripts, are at <a href="https://ai.engineer/data">ai.engineer/data</a> (MCP: <a href="https://ai.engineer/mcp">ai.engineer/mcp</a>), so they are not repeated here.
 Host of a show here and want it removed, or know a show that belongs? <a href="${REPO}/issues">Open an issue</a>.
 · <a href="https://www.rhyslindmark.com/">Rhys Lindmark</a>
 </footer>
@@ -181,7 +182,7 @@ ${ep.summary ? `<h2>Summary</h2><p>${esc(ep.summary)}</p>` : ''}
 ${ep.takeaways?.length ? `<h2>Takeaways</h2><ul class="takeaways">${ep.takeaways.map(t => `<li>${esc(t)}</li>`).join('')}</ul>` : ''}
 ${ep.topics?.length ? `<div class="tags">${ep.topics.map(t => `<a class="tag" href="${BASE}/?topic=${encodeURIComponent(t)}">#${esc(t)}</a>`).join('')}</div>` : ''}
 <h2>Transcript</h2>
-<p class="note">${esc(ep.transcriptSource)}.${ep.summary ? ` Summary and takeaways by ${esc(ep.summaryModel)}.` : ''} Machine-made: check quotes against <a href="${esc(original)}">the episode</a>.</p>
+<p class="note">${ep.transcriptSource.startsWith('publisher') ? `Transcript published by the show${ep.transcriptUrl ? ` (<a href="${esc(ep.transcriptUrl)}">source</a>)` : ''}.` : `${esc(ep.transcriptSource)}.`}${ep.summary ? ` Summary and takeaways by ${esc(ep.summaryModel)}.` : ''} ${ep.transcriptSource.startsWith('transcribed') ? 'Machine-made: check' : 'Check'} quotes against <a href="${esc(original)}">the episode</a>.</p>
 <div class="transcript">
 ${transcriptHTML(ep.transcript)}
 </div>`;
@@ -203,6 +204,8 @@ function llmsTxt(episodes, feeds) {
 		`Shows: ${feeds.map(f => f.name).join(', ')}.`,
 		'',
 		`Machine-readable index of every episode (no transcripts): ${SITE}/index.json`,
+		'',
+		'Also see: AI Engineer conference talks with transcripts are at https://ai.engineer/data (MCP: https://ai.engineer/mcp); they are not repeated here.',
 		'',
 		'## Episodes (newest first)',
 		'',
