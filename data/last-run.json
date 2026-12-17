@@ -1,5 +1,5 @@
 {
-	"started": "2026-12-16T23:14:35.052Z",
+	"started": "2026-12-17T18:32:27.626Z",
 	"hasKey": true,
 	"feeds": {
 		"scaling-devtools": {
@@ -9,16 +9,16 @@
 			"recent": 1
 		},
 		"heavybit": {
-			"recent": 5
+			"recent": 4
 		},
 		"devtools-fm": {
 			"recent": 1
 		},
 		"dev-interrupted": {
-			"recent": 9
+			"recent": 8
 		},
 		"latent-space": {
-			"recent": 17
+			"recent": 19
 		},
 		"pragmatic-engineer": {
 			"error": "GET https://api.substack.com/feed/podcast/458709.rss -> 403"
@@ -27,7 +27,7 @@
 			"recent": 5
 		},
 		"agents-and-engineers": {
-			"recent": 5
+			"recent": 4
 		},
 		"software-engineering-daily": {
 			"recent": 9
@@ -39,10 +39,29 @@
 			"recent": 0
 		}
 	},
-	"added": [],
+	"added": [
+		{
+			"show": "Latent Space",
+			"title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+			"source": "feed (text/vtt)",
+			"words": 18610
+		},
+		{
+			"show": "Software Engineering Daily",
+			"title": "Inside Meta’s Open-Source Build System",
+			"source": "publisher (transcript file)",
+			"words": 9350
+		},
+		{
+			"show": "Latent Space",
+			"title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
+			"source": "feed (text/vtt)",
+			"words": 22096
+		}
+	],
 	"failed": [],
 	"deferred": 0,
 	"summarized": 0,
-	"finished": "2026-12-16T23:16:07.370Z",
+	"finished": "2026-12-17T18:34:31.528Z",
 	"audioMinutes": 0
 }

@@ -1,4 +1,9 @@
 {
+	"03bca862dfe7f9f6": {
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-12-17-inside-meta-s-open-source-build-system.md",
+		"source": "publisher (transcript file)"
+	},
 	"0c0d4a037d4c0f5c": {
 		"status": "done",
 		"path": "transcripts/changelog-interviews/2026-12-15-let-detail-sweat-the-details.md",
@@ -224,6 +229,11 @@
 		"path": "transcripts/agents-and-engineers/2026-12-08-12-weeks-of-roadmap-in-2-days.md",
 		"source": "feed (text/vtt)"
 	},
+	"de83d70c17b5b9b8": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-12-17-the-state-of-agent-engineering-harrison-chase-and-julia-schottenstein.md",
+		"source": "feed (text/vtt)"
+	},
 	"df6c1d2703573ccb": {
 		"status": "done",
 		"path": "transcripts/software-engineering-daily/2026-11-17-the-technical-interview-is-broken.md",
@@ -262,6 +272,11 @@
 	"e95ae7f282f7013e": {
 		"status": "done",
 		"path": "transcripts/agents-and-engineers/2026-12-01-why-you-shouldn-t-train-your-own-model.md",
+		"source": "feed (text/vtt)"
+	},
+	"ecd68c5b6a49ed92": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-12-17-a-gpu-for-biology-adrian-veres-and-sam-sinai-dyno-therapeutics.md",
 		"source": "feed (text/vtt)"
 	},
 	"ee8c04eae1c30ad8": {
