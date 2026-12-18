@@ -1,5 +1,5 @@
 {
-	"started": "2026-12-17T18:32:27.626Z",
+	"started": "2026-12-18T18:14:13.659Z",
 	"hasKey": true,
 	"feeds": {
 		"scaling-devtools": {
@@ -18,7 +18,7 @@
 			"recent": 8
 		},
 		"latent-space": {
-			"recent": 19
+			"recent": 20
 		},
 		"pragmatic-engineer": {
 			"error": "GET https://api.substack.com/feed/podcast/458709.rss -> 403"
@@ -42,26 +42,14 @@
 	"added": [
 		{
 			"show": "Latent Space",
-			"title": "The State of Agent Engineering — Harrison Chase & Julia Schottenstein, LangChain",
+			"title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
 			"source": "feed (text/vtt)",
-			"words": 18610
-		},
-		{
-			"show": "Software Engineering Daily",
-			"title": "Inside Meta’s Open-Source Build System",
-			"source": "publisher (transcript file)",
-			"words": 9350
-		},
-		{
-			"show": "Latent Space",
-			"title": "🔬 A GPU for Biology — Adrian Veres & Sam Sinai, Dyno Therapeutics",
-			"source": "feed (text/vtt)",
-			"words": 22096
+			"words": 11473
 		}
 	],
 	"failed": [],
 	"deferred": 0,
 	"summarized": 0,
-	"finished": "2026-12-17T18:34:31.528Z",
+	"finished": "2026-12-18T18:15:51.623Z",
 	"audioMinutes": 0
 }
