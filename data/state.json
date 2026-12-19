@@ -304,6 +304,11 @@
 		"path": "transcripts/software-engineering-daily/2026-11-26-temporal-and-durable-execution-for-ai-agents.md",
 		"source": "publisher (transcript file)"
 	},
+	"f767f5e068d5c66d": {
+		"status": "done",
+		"path": "transcripts/changelog-interviews/2026-12-17-cooking-for-other-cooks.md",
+		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
+	},
 	"faa4a5eae8dc27fb": {
 		"status": "done",
 		"path": "transcripts/latent-space/2026-12-04-inside-artificial-analysis-v5-how-the-ai-leaderboard-got-rebuilt.md",

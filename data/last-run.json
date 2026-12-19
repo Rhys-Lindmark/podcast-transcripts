@@ -1,5 +1,5 @@
 {
-	"started": "2026-12-18T18:14:13.659Z",
+	"started": "2026-12-19T17:44:29.437Z",
 	"hasKey": true,
 	"feeds": {
 		"scaling-devtools": {
@@ -9,7 +9,7 @@
 			"recent": 1
 		},
 		"heavybit": {
-			"recent": 4
+			"recent": 3
 		},
 		"devtools-fm": {
 			"recent": 1
@@ -18,7 +18,7 @@
 			"recent": 8
 		},
 		"latent-space": {
-			"recent": 20
+			"recent": 19
 		},
 		"pragmatic-engineer": {
 			"error": "GET https://api.substack.com/feed/podcast/458709.rss -> 403"
@@ -30,7 +30,7 @@
 			"recent": 4
 		},
 		"software-engineering-daily": {
-			"recent": 9
+			"recent": 8
 		},
 		"open-source-startup": {
 			"recent": 0
@@ -41,15 +41,15 @@
 	},
 	"added": [
 		{
-			"show": "Latent Space",
-			"title": "Dark Factories Are Total Bullshit — Atlassian CEO Mike Cannon-Brookes",
-			"source": "feed (text/vtt)",
-			"words": 11473
+			"show": "Changelog Interviews",
+			"title": "Cooking for other cooks",
+			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
+			"words": 18542
 		}
 	],
 	"failed": [],
 	"deferred": 0,
 	"summarized": 0,
-	"finished": "2026-12-18T18:15:51.623Z",
-	"audioMinutes": 0
+	"finished": "2026-12-19T17:47:55.989Z",
+	"audioMinutes": 104
 }
