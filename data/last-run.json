@@ -1,5 +1,5 @@
 {
-	"started": "2026-12-19T17:44:29.437Z",
+	"started": "2026-12-20T17:52:48.118Z",
 	"hasKey": true,
 	"feeds": {
 		"scaling-devtools": {
@@ -18,10 +18,10 @@
 			"recent": 8
 		},
 		"latent-space": {
-			"recent": 19
+			"recent": 18
 		},
 		"pragmatic-engineer": {
-			"error": "GET https://api.substack.com/feed/podcast/458709.rss -> 403"
+			"recent": 4
 		},
 		"changelog-interviews": {
 			"recent": 5
@@ -41,15 +41,15 @@
 	},
 	"added": [
 		{
-			"show": "Changelog Interviews",
-			"title": "Cooking for other cooks",
-			"source": "transcribed from audio (qwen/qwen3.8-omni-flash)",
-			"words": 18542
+			"show": "The Pragmatic Engineer",
+			"title": "Building AI agents with Angie Jones",
+			"source": "feed (text/vtt)",
+			"words": 14660
 		}
 	],
 	"failed": [],
 	"deferred": 0,
 	"summarized": 0,
-	"finished": "2026-12-19T17:47:55.989Z",
-	"audioMinutes": 104
+	"finished": "2026-12-20T17:53:02.218Z",
+	"audioMinutes": 0
 }

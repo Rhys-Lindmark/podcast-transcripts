@@ -109,6 +109,11 @@
 		"path": "transcripts/software-engineering-daily/2026-12-10-sed-news-nvidia-s-ceo-reversal-anthropic-s-ipo-and-git-at-agent-scale.md",
 		"source": "publisher (transcript file)"
 	},
+	"6e20ed00287327dc": {
+		"status": "done",
+		"path": "transcripts/pragmatic-engineer/2026-12-16-building-ai-agents-with-angie-jones.md",
+		"source": "feed (text/vtt)"
+	},
 	"79cd278612ce018f": {
 		"status": "done",
 		"path": "transcripts/latent-space/2026-12-15-how-harbor-became-the-standard-for-ai-agent-evals-alex-shaw-manifest.md",
