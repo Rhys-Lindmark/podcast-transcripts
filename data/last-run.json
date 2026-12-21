@@ -1,5 +1,5 @@
 {
-	"started": "2026-12-20T17:52:48.118Z",
+	"started": "2026-12-21T21:46:07.512Z",
 	"hasKey": true,
 	"feeds": {
 		"scaling-devtools": {
@@ -15,16 +15,16 @@
 			"recent": 1
 		},
 		"dev-interrupted": {
-			"recent": 8
+			"recent": 7
 		},
 		"latent-space": {
-			"recent": 18
+			"recent": 19
 		},
 		"pragmatic-engineer": {
 			"recent": 4
 		},
 		"changelog-interviews": {
-			"recent": 5
+			"recent": 4
 		},
 		"agents-and-engineers": {
 			"recent": 4
@@ -41,15 +41,15 @@
 	},
 	"added": [
 		{
-			"show": "The Pragmatic Engineer",
-			"title": "Building AI agents with Angie Jones",
+			"show": "Latent Space",
+			"title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
 			"source": "feed (text/vtt)",
-			"words": 14660
+			"words": 14198
 		}
 	],
 	"failed": [],
 	"deferred": 0,
 	"summarized": 0,
-	"finished": "2026-12-20T17:53:02.218Z",
+	"finished": "2026-12-21T21:46:14.567Z",
 	"audioMinutes": 0
 }

@@ -1,51 +1,51 @@
 {
 	"scaling-devtools": {
-		"lastOk": "2026-12-20T17:52:48.275Z",
+		"lastOk": "2026-12-21T21:46:07.666Z",
 		"failures": 0
 	},
 	"community-pulse": {
-		"lastOk": "2026-12-20T17:52:48.390Z",
+		"lastOk": "2026-12-21T21:46:07.774Z",
 		"failures": 0
 	},
 	"heavybit": {
-		"lastOk": "2026-12-20T17:52:49.086Z",
+		"lastOk": "2026-12-21T21:46:08.221Z",
 		"failures": 0
 	},
 	"devtools-fm": {
-		"lastOk": "2026-12-20T17:52:49.164Z",
+		"lastOk": "2026-12-21T21:46:08.296Z",
 		"failures": 0
 	},
 	"dev-interrupted": {
-		"lastOk": "2026-12-20T17:52:49.248Z",
+		"lastOk": "2026-12-21T21:46:08.381Z",
 		"failures": 0
 	},
 	"latent-space": {
-		"lastOk": "2026-12-20T17:52:49.510Z",
+		"lastOk": "2026-12-21T21:46:08.656Z",
 		"failures": 0
 	},
 	"pragmatic-engineer": {
 		"lastErrorAt": "2026-12-19T17:46:02.270Z",
 		"failures": 0,
-		"lastOk": "2026-12-20T17:52:49.573Z"
+		"lastOk": "2026-12-21T21:46:08.701Z"
 	},
 	"changelog-interviews": {
-		"lastOk": "2026-12-20T17:52:50.258Z",
+		"lastOk": "2026-12-21T21:46:09.184Z",
 		"failures": 0
 	},
 	"agents-and-engineers": {
-		"lastOk": "2026-12-20T17:52:50.283Z",
+		"lastOk": "2026-12-21T21:46:09.209Z",
 		"failures": 0
 	},
 	"software-engineering-daily": {
-		"lastOk": "2026-12-20T17:52:50.390Z",
+		"lastOk": "2026-12-21T21:46:09.310Z",
 		"failures": 0
 	},
 	"open-source-startup": {
-		"lastOk": "2026-12-20T17:52:50.438Z",
+		"lastOk": "2026-12-21T21:46:09.344Z",
 		"failures": 0
 	},
 	"business-of-open-source": {
-		"lastOk": "2026-12-20T17:52:50.480Z",
+		"lastOk": "2026-12-21T21:46:09.391Z",
 		"failures": 0
 	}
 }

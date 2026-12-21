@@ -169,6 +169,11 @@
 		"path": "transcripts/latent-space/2026-12-04-inside-ode-with-anthropic-s-1-5b-ai-services-bet-eddie-siegel-and.md",
 		"source": "feed (text/vtt)"
 	},
+	"9ec8f68a23b0dd4a": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-jared-friedman-forward.md",
+		"source": "feed (text/vtt)"
+	},
 	"a45762abfe7825dd": {
 		"status": "done",
 		"path": "transcripts/dev-interrupted/2026-12-04-your-next-observability-user-is-an-agent-grafana-labs-jen-villa.md",
