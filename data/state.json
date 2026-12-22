@@ -154,6 +154,11 @@
 		"path": "transcripts/latent-space/2026-11-16-building-visual-intelligence-andreas-blattmann-and-dustin-podell.md",
 		"source": "feed (text/vtt)"
 	},
+	"9562bc18d18cbf74": {
+		"status": "done",
+		"path": "transcripts/agents-and-engineers/2026-12-22-your-coding-agent-needs-an-sre.md",
+		"source": "feed (text/vtt)"
+	},
 	"96509fe159c5ccdd": {
 		"status": "done",
 		"path": "transcripts/heavybit/2026-12-15-ep-17-non-deterministic-abstraction-layer-with-vera-reynolds-and-reid.md",
@@ -173,6 +178,11 @@
 		"status": "done",
 		"path": "transcripts/latent-space/2026-12-21-how-y-combinator-reinvented-itself-for-ai-jared-friedman-forward.md",
 		"source": "feed (text/vtt)"
+	},
+	"a2a4b7a03ddae16c": {
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-12-22-leading-engineering-teams-through-ai-adoption.md",
+		"source": "publisher (transcript file)"
 	},
 	"a45762abfe7825dd": {
 		"status": "done",

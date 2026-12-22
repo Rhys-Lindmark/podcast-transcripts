@@ -1,5 +1,5 @@
 {
-	"started": "2026-12-21T21:46:07.512Z",
+	"started": "2026-12-22T19:58:07.206Z",
 	"hasKey": true,
 	"feeds": {
 		"scaling-devtools": {
@@ -21,16 +21,16 @@
 			"recent": 19
 		},
 		"pragmatic-engineer": {
-			"recent": 4
+			"error": "GET https://api.substack.com/feed/podcast/458709.rss -> 403"
 		},
 		"changelog-interviews": {
 			"recent": 4
 		},
 		"agents-and-engineers": {
-			"recent": 4
+			"recent": 5
 		},
 		"software-engineering-daily": {
-			"recent": 8
+			"recent": 9
 		},
 		"open-source-startup": {
 			"recent": 0
@@ -41,15 +41,21 @@
 	},
 	"added": [
 		{
-			"show": "Latent Space",
-			"title": "How Y Combinator Reinvented Itself for AI — Jared Friedman | Forward Deployed",
+			"show": "Software Engineering Daily",
+			"title": "Leading Engineering Teams Through AI Adoption",
+			"source": "publisher (transcript file)",
+			"words": 8562
+		},
+		{
+			"show": "Agents and Engineers",
+			"title": "Your Coding Agent Needs an SRE",
 			"source": "feed (text/vtt)",
-			"words": 14198
+			"words": 8163
 		}
 	],
 	"failed": [],
 	"deferred": 0,
 	"summarized": 0,
-	"finished": "2026-12-21T21:46:14.567Z",
+	"finished": "2026-12-22T19:59:53.253Z",
 	"audioMinutes": 0
 }
