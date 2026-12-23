@@ -1,5 +1,5 @@
 {
-	"started": "2026-12-22T19:58:07.206Z",
+	"started": "2026-12-23T19:39:44.010Z",
 	"hasKey": true,
 	"feeds": {
 		"scaling-devtools": {
@@ -21,7 +21,7 @@
 			"recent": 19
 		},
 		"pragmatic-engineer": {
-			"error": "GET https://api.substack.com/feed/podcast/458709.rss -> 403"
+			"recent": 4
 		},
 		"changelog-interviews": {
 			"recent": 4
@@ -39,23 +39,10 @@
 			"recent": 0
 		}
 	},
-	"added": [
-		{
-			"show": "Software Engineering Daily",
-			"title": "Leading Engineering Teams Through AI Adoption",
-			"source": "publisher (transcript file)",
-			"words": 8562
-		},
-		{
-			"show": "Agents and Engineers",
-			"title": "Your Coding Agent Needs an SRE",
-			"source": "feed (text/vtt)",
-			"words": 8163
-		}
-	],
+	"added": [],
 	"failed": [],
 	"deferred": 0,
 	"summarized": 0,
-	"finished": "2026-12-22T19:59:53.253Z",
+	"finished": "2026-12-23T19:39:46.206Z",
 	"audioMinutes": 0
 }
