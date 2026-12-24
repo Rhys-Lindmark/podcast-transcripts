@@ -34,6 +34,11 @@
 		"path": "transcripts/heavybit/2026-11-17-ep-94-how-ambitious-can-we-be-with-obie-fernandez.md",
 		"source": "publisher (episode page)"
 	},
+	"2ba0f5e2775ca123": {
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-12-24-physics-systems-in-games.md",
+		"source": "publisher (transcript file)"
+	},
 	"2bcb9e39669f152e": {
 		"status": "done",
 		"path": "transcripts/software-engineering-daily/2026-11-19-the-rise-of-the-software-factories.md",
@@ -242,6 +247,11 @@
 	"d5d1d587582bfd13": {
 		"status": "done",
 		"path": "transcripts/latent-space/2026-12-04-deep-dive-on-grok-bot-1-0-lauren-tan-and-matt-palmer-spacexsi.md",
+		"source": "feed (text/vtt)"
+	},
+	"d641c24f91685431": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-12-24-the-death-of-human-code-review-greptile-ceo-daksh-gupta.md",
 		"source": "feed (text/vtt)"
 	},
 	"d86ea70c727f4471": {

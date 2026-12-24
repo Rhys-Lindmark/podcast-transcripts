@@ -1,5 +1,5 @@
 {
-	"started": "2026-12-23T19:39:44.010Z",
+	"started": "2026-12-24T19:37:03.218Z",
 	"hasKey": true,
 	"feeds": {
 		"scaling-devtools": {
@@ -15,19 +15,19 @@
 			"recent": 1
 		},
 		"dev-interrupted": {
-			"recent": 7
+			"recent": 6
 		},
 		"latent-space": {
-			"recent": 19
+			"recent": 20
 		},
 		"pragmatic-engineer": {
-			"recent": 4
+			"error": "GET https://api.substack.com/feed/podcast/458709.rss -> 403"
 		},
 		"changelog-interviews": {
 			"recent": 4
 		},
 		"agents-and-engineers": {
-			"recent": 5
+			"recent": 4
 		},
 		"software-engineering-daily": {
 			"recent": 9
@@ -39,10 +39,23 @@
 			"recent": 0
 		}
 	},
-	"added": [],
+	"added": [
+		{
+			"show": "Latent Space",
+			"title": "The Death of Human Code Review? — Greptile CEO Daksh Gupta",
+			"source": "feed (text/vtt)",
+			"words": 21806
+		},
+		{
+			"show": "Software Engineering Daily",
+			"title": "Physics Systems in Games",
+			"source": "publisher (transcript file)",
+			"words": 9554
+		}
+	],
 	"failed": [],
 	"deferred": 0,
 	"summarized": 0,
-	"finished": "2026-12-23T19:39:46.206Z",
+	"finished": "2026-12-24T19:38:47.050Z",
 	"audioMinutes": 0
 }
