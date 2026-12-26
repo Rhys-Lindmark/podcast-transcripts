@@ -1,5 +1,5 @@
 {
-	"started": "2026-12-25T19:23:44.326Z",
+	"started": "2026-12-26T18:15:19.080Z",
 	"hasKey": true,
 	"feeds": {
 		"scaling-devtools": {
@@ -18,7 +18,7 @@
 			"recent": 6
 		},
 		"latent-space": {
-			"recent": 20
+			"recent": 19
 		},
 		"pragmatic-engineer": {
 			"error": "GET https://api.substack.com/feed/podcast/458709.rss -> 403"
@@ -30,7 +30,7 @@
 			"recent": 4
 		},
 		"software-engineering-daily": {
-			"recent": 9
+			"recent": 8
 		},
 		"open-source-startup": {
 			"recent": 0
@@ -43,6 +43,6 @@
 	"failed": [],
 	"deferred": 0,
 	"summarized": 0,
-	"finished": "2026-12-25T19:25:16.375Z",
+	"finished": "2026-12-26T18:16:52.143Z",
 	"audioMinutes": 0
 }
