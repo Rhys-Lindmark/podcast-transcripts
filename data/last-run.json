@@ -1,5 +1,5 @@
 {
-	"started": "2026-12-26T18:15:19.080Z",
+	"started": "2026-12-27T18:31:37.842Z",
 	"hasKey": true,
 	"feeds": {
 		"scaling-devtools": {
@@ -39,10 +39,17 @@
 			"recent": 0
 		}
 	},
-	"added": [],
+	"added": [
+		{
+			"show": "Latent Space",
+			"title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
+			"source": "feed (text/vtt)",
+			"words": 16929
+		}
+	],
 	"failed": [],
 	"deferred": 0,
 	"summarized": 0,
-	"finished": "2026-12-26T18:16:52.143Z",
+	"finished": "2026-12-27T18:33:15.236Z",
 	"audioMinutes": 0
 }

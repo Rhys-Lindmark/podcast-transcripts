@@ -219,6 +219,11 @@
 		"path": "transcripts/software-engineering-daily/2026-12-01-uber-s-approach-to-running-a-software-factory.md",
 		"source": "publisher (transcript file)"
 	},
+	"b76a3002907575e6": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-12-26-do-ai-models-know-when-they-re-cheating-daniel-balsam-goodfire-cto.md",
+		"source": "feed (text/vtt)"
+	},
 	"bda017dcc45cdd63": {
 		"status": "done",
 		"path": "transcripts/dev-interrupted/2026-12-15-inside-linearb-s-agentic-newsroom-at-dev-interrupted-season-6-finale.md",
