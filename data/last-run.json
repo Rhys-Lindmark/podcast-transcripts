@@ -1,5 +1,5 @@
 {
-	"started": "2026-12-27T18:31:37.842Z",
+	"started": "2026-12-28T23:27:47.023Z",
 	"hasKey": true,
 	"feeds": {
 		"scaling-devtools": {
@@ -15,13 +15,13 @@
 			"recent": 1
 		},
 		"dev-interrupted": {
-			"recent": 6
+			"recent": 5
 		},
 		"latent-space": {
-			"recent": 19
+			"recent": 18
 		},
 		"pragmatic-engineer": {
-			"error": "GET https://api.substack.com/feed/podcast/458709.rss -> 403"
+			"recent": 3
 		},
 		"changelog-interviews": {
 			"recent": 3
@@ -39,17 +39,10 @@
 			"recent": 0
 		}
 	},
-	"added": [
-		{
-			"show": "Latent Space",
-			"title": "Do AI Models Know When They’re Cheating? — Daniel Balsam, Goodfire CTO",
-			"source": "feed (text/vtt)",
-			"words": 16929
-		}
-	],
+	"added": [],
 	"failed": [],
 	"deferred": 0,
 	"summarized": 0,
-	"finished": "2026-12-27T18:33:15.236Z",
+	"finished": "2026-12-28T23:27:48.667Z",
 	"audioMinutes": 0
 }
