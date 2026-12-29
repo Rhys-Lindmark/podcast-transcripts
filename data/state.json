@@ -129,6 +129,11 @@
 		"path": "transcripts/agents-and-engineers/2026-11-24-opinionated-stacks-as-guardrails-for-agents.md",
 		"source": "feed (text/vtt)"
 	},
+	"80cee744dccb52fa": {
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-12-29-perplexity-s-ai-agent-infrastructure.md",
+		"source": "publisher (transcript file)"
+	},
 	"831c00f0d5053201": {
 		"status": "done",
 		"path": "transcripts/dev-interrupted/2026-11-17-you-can-t-blame-ai-for-the-code-you-ship-freshworks-murali-swaminathan.md",

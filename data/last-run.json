@@ -1,5 +1,5 @@
 {
-	"started": "2026-12-28T23:27:47.023Z",
+	"started": "2026-12-29T20:53:56.594Z",
 	"hasKey": true,
 	"feeds": {
 		"scaling-devtools": {
@@ -21,7 +21,7 @@
 			"recent": 18
 		},
 		"pragmatic-engineer": {
-			"recent": 3
+			"error": "GET https://api.substack.com/feed/podcast/458709.rss -> 403"
 		},
 		"changelog-interviews": {
 			"recent": 3
@@ -30,7 +30,7 @@
 			"recent": 4
 		},
 		"software-engineering-daily": {
-			"recent": 8
+			"recent": 9
 		},
 		"open-source-startup": {
 			"recent": 0
@@ -39,10 +39,17 @@
 			"recent": 0
 		}
 	},
-	"added": [],
+	"added": [
+		{
+			"show": "Software Engineering Daily",
+			"title": "Perplexity’s AI Agent Infrastructure",
+			"source": "publisher (transcript file)",
+			"words": 4954
+		}
+	],
 	"failed": [],
 	"deferred": 0,
 	"summarized": 0,
-	"finished": "2026-12-28T23:27:48.667Z",
+	"finished": "2026-12-29T20:55:33.060Z",
 	"audioMinutes": 0
 }
