@@ -1,5 +1,5 @@
 {
-	"started": "2026-12-29T20:53:56.594Z",
+	"started": "2026-12-30T20:20:40.751Z",
 	"hasKey": true,
 	"feeds": {
 		"scaling-devtools": {
@@ -12,7 +12,7 @@
 			"recent": 2
 		},
 		"devtools-fm": {
-			"recent": 1
+			"recent": 0
 		},
 		"dev-interrupted": {
 			"recent": 5
@@ -41,15 +41,15 @@
 	},
 	"added": [
 		{
-			"show": "Software Engineering Daily",
-			"title": "Perplexity’s AI Agent Infrastructure",
-			"source": "publisher (transcript file)",
-			"words": 4954
+			"show": "Latent Space",
+			"title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+			"source": "feed (text/vtt)",
+			"words": 15635
 		}
 	],
 	"failed": [],
 	"deferred": 0,
 	"summarized": 0,
-	"finished": "2026-12-29T20:55:33.060Z",
+	"finished": "2026-12-30T20:22:22.023Z",
 	"audioMinutes": 0
 }

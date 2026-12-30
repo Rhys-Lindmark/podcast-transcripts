@@ -154,6 +154,11 @@
 		"path": "transcripts/community-pulse/2026-12-11-the-evolution-of-devrel.md",
 		"source": "transcribed from audio (qwen/qwen3.8-omni-flash)"
 	},
+	"89d24d1dedff50f0": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-12-29-the-future-of-computing-is-a-conversation-kwindla-hultman-kramer.md",
+		"source": "feed (text/vtt)"
+	},
 	"90b4a63d19822591": {
 		"status": "done",
 		"path": "transcripts/latent-space/2026-12-06-neurips-2026-preview-alphaxiv-s-top-100-papers-of-2026.md",
