@@ -84,6 +84,11 @@
 		"path": "transcripts/pragmatic-engineer/2026-11-16-software-engineering-after-code-becomes-cheap-with-satya-nadella.md",
 		"source": "feed (text/vtt)"
 	},
+	"48bc74aa9d6d0e8d": {
+		"status": "done",
+		"path": "transcripts/latent-space/2026-12-30-how-ai-agents-are-transforming-healthcare-dhruv-parthasarathy-commure.md",
+		"source": "feed (text/vtt)"
+	},
 	"498f1325a106fd12": {
 		"status": "done",
 		"path": "transcripts/software-engineering-daily/2026-11-24-steve-yegge-on-building-software-factories.md",
@@ -118,6 +123,11 @@
 		"status": "done",
 		"path": "transcripts/pragmatic-engineer/2026-12-16-building-ai-agents-with-angie-jones.md",
 		"source": "feed (text/vtt)"
+	},
+	"7211171f21cc7842": {
+		"status": "done",
+		"path": "transcripts/software-engineering-daily/2026-12-31-engineering-a-payments-platform-at-capital-one.md",
+		"source": "publisher (transcript file)"
 	},
 	"79cd278612ce018f": {
 		"status": "done",

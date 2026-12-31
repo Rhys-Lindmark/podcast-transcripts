@@ -1,5 +1,5 @@
 {
-	"started": "2026-12-30T20:20:40.751Z",
+	"started": "2026-12-31T20:37:34.312Z",
 	"hasKey": true,
 	"feeds": {
 		"scaling-devtools": {
@@ -15,7 +15,7 @@
 			"recent": 0
 		},
 		"dev-interrupted": {
-			"recent": 5
+			"recent": 4
 		},
 		"latent-space": {
 			"recent": 18
@@ -27,7 +27,7 @@
 			"recent": 3
 		},
 		"agents-and-engineers": {
-			"recent": 4
+			"recent": 3
 		},
 		"software-engineering-daily": {
 			"recent": 9
@@ -41,15 +41,21 @@
 	},
 	"added": [
 		{
+			"show": "Software Engineering Daily",
+			"title": "Engineering a Payments Platform at Capital One",
+			"source": "publisher (transcript file)",
+			"words": 6548
+		},
+		{
 			"show": "Latent Space",
-			"title": "The Future of Computing Is a Conversation — Kwindla Hultman Kramer, Deepgram",
+			"title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
 			"source": "feed (text/vtt)",
-			"words": 15635
+			"words": 18884
 		}
 	],
 	"failed": [],
 	"deferred": 0,
 	"summarized": 0,
-	"finished": "2026-12-30T20:22:22.023Z",
+	"finished": "2026-12-31T20:39:18.643Z",
 	"audioMinutes": 0
 }
