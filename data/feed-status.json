@@ -1,52 +1,52 @@
 {
 	"scaling-devtools": {
-		"lastOk": "2026-12-31T20:37:34.922Z",
+		"lastOk": "2027-01-01T20:56:56.169Z",
 		"failures": 0
 	},
 	"community-pulse": {
-		"lastOk": "2026-12-31T20:37:35.654Z",
+		"lastOk": "2027-01-01T20:56:56.332Z",
 		"failures": 0
 	},
 	"heavybit": {
-		"lastOk": "2026-12-31T20:37:36.013Z",
+		"lastOk": "2027-01-01T20:56:56.726Z",
 		"failures": 0
 	},
 	"devtools-fm": {
-		"lastOk": "2026-12-31T20:37:36.499Z",
+		"lastOk": "2027-01-01T20:56:56.914Z",
 		"failures": 0
 	},
 	"dev-interrupted": {
-		"lastOk": "2026-12-31T20:37:36.763Z",
+		"lastOk": "2027-01-01T20:56:57.123Z",
 		"failures": 0
 	},
 	"latent-space": {
-		"lastOk": "2026-12-31T20:37:37.049Z",
+		"lastOk": "2027-01-01T20:56:57.423Z",
 		"failures": 0
 	},
 	"pragmatic-engineer": {
-		"lastErrorAt": "2026-12-31T20:39:07.235Z",
-		"failures": 3,
+		"lastErrorAt": "2027-01-01T20:58:27.612Z",
+		"failures": 4,
 		"lastOk": "2026-12-28T23:27:48.235Z",
 		"lastError": "GET https://api.substack.com/feed/podcast/458709.rss -> 403"
 	},
 	"changelog-interviews": {
-		"lastOk": "2026-12-31T20:39:08.050Z",
+		"lastOk": "2027-01-01T20:58:28.274Z",
 		"failures": 0
 	},
 	"agents-and-engineers": {
-		"lastOk": "2026-12-31T20:39:08.116Z",
+		"lastOk": "2027-01-01T20:58:28.328Z",
 		"failures": 0
 	},
 	"software-engineering-daily": {
-		"lastOk": "2026-12-31T20:39:08.269Z",
+		"lastOk": "2027-01-01T20:58:28.474Z",
 		"failures": 0
 	},
 	"open-source-startup": {
-		"lastOk": "2026-12-31T20:39:08.429Z",
+		"lastOk": "2027-01-01T20:58:28.624Z",
 		"failures": 0
 	},
 	"business-of-open-source": {
-		"lastOk": "2026-12-31T20:39:08.809Z",
+		"lastOk": "2027-01-01T20:58:28.697Z",
 		"failures": 0
 	}
 }

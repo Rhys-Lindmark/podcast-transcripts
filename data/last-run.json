@@ -1,5 +1,5 @@
 {
-	"started": "2026-12-31T20:37:34.312Z",
+	"started": "2027-01-01T20:56:55.917Z",
 	"hasKey": true,
 	"feeds": {
 		"scaling-devtools": {
@@ -18,7 +18,7 @@
 			"recent": 4
 		},
 		"latent-space": {
-			"recent": 18
+			"recent": 19
 		},
 		"pragmatic-engineer": {
 			"error": "GET https://api.substack.com/feed/podcast/458709.rss -> 403"
@@ -41,21 +41,15 @@
 	},
 	"added": [
 		{
-			"show": "Software Engineering Daily",
-			"title": "Engineering a Payments Platform at Capital One",
-			"source": "publisher (transcript file)",
-			"words": 6548
-		},
-		{
 			"show": "Latent Space",
-			"title": "How AI Agents are Transforming Healthcare | Dhruv Parthasarathy, Commure",
+			"title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
 			"source": "feed (text/vtt)",
-			"words": 18884
+			"words": 10906
 		}
 	],
 	"failed": [],
 	"deferred": 0,
 	"summarized": 0,
-	"finished": "2026-12-31T20:39:18.643Z",
+	"finished": "2027-01-01T20:58:33.863Z",
 	"audioMinutes": 0
 }
