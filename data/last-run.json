@@ -1,5 +1,5 @@
 {
-	"started": "2027-01-01T20:56:55.917Z",
+	"started": "2027-01-02T19:00:05.739Z",
 	"hasKey": true,
 	"feeds": {
 		"scaling-devtools": {
@@ -18,7 +18,7 @@
 			"recent": 4
 		},
 		"latent-space": {
-			"recent": 19
+			"recent": 18
 		},
 		"pragmatic-engineer": {
 			"error": "GET https://api.substack.com/feed/podcast/458709.rss -> 403"
@@ -30,7 +30,7 @@
 			"recent": 3
 		},
 		"software-engineering-daily": {
-			"recent": 9
+			"recent": 8
 		},
 		"open-source-startup": {
 			"recent": 0
@@ -39,17 +39,10 @@
 			"recent": 0
 		}
 	},
-	"added": [
-		{
-			"show": "Latent Space",
-			"title": "Creating Luck and Latent Space ft Gergely Orosz and 2026 Greatest Hits (Year in Review)",
-			"source": "feed (text/vtt)",
-			"words": 10906
-		}
-	],
+	"added": [],
 	"failed": [],
 	"deferred": 0,
 	"summarized": 0,
-	"finished": "2027-01-01T20:58:33.863Z",
+	"finished": "2027-01-02T19:01:38.692Z",
 	"audioMinutes": 0
 }
